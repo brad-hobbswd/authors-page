@@ -1208,3 +1208,204 @@ footer {
         animation-iteration-count: 1 !important;
     }
 }
+
+/* =========================================================
+   SITE NAV DROPDOWN AND EXACT SITE FOOTER
+   ========================================================= */
+
+.nav-dropdown {
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.nav-dropdown-main {
+    display: inline-flex;
+    align-items: center;
+}
+
+.nav-dropdown-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 38px;
+    border: none;
+    background: transparent;
+    color: var(--gold-light);
+    cursor: pointer;
+}
+
+.nav-dropdown-toggle span {
+    font-size: 1.1rem;
+    transition: transform var(--transition);
+}
+
+.nav-dropdown.is-open .nav-dropdown-toggle span {
+    transform: rotate(180deg);
+}
+
+.nav-dropdown-menu {
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 0;
+    min-width: 220px;
+    padding: 10px;
+    background: var(--navy-deep);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-small);
+    box-shadow: var(--shadow-medium);
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(8px);
+    transition: opacity var(--transition), visibility var(--transition), transform var(--transition);
+    z-index: 1001;
+}
+
+.nav-dropdown.is-open .nav-dropdown-menu,
+.nav-dropdown:hover .nav-dropdown-menu,
+.nav-dropdown:focus-within .nav-dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0);
+}
+
+.nav-dropdown-menu a {
+    display: block;
+    padding: 10px 14px;
+    white-space: nowrap;
+}
+
+.menu-coming {
+    display: inline-block;
+    margin-left: 6px;
+    font-size: 0.65rem;
+    color: var(--gold-light);
+}
+
+/* Footer class matches homepage markup exactly */
+.footer {
+    position: relative;
+    overflow: hidden;
+    padding: 70px 20px 30px;
+    background: var(--navy-deep);
+    color: rgba(255, 255, 255, 0.68);
+}
+
+.footer-inner {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: var(--max-width);
+    margin: 0 auto;
+}
+
+.footer-brand {
+    margin-bottom: 15px;
+    font-family: 'Cinzel', serif;
+    font-size: 1.3rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--white);
+}
+
+.footer-tag {
+    margin-bottom: 15px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    color: var(--gold-light);
+}
+
+.footer-motto {
+    margin-bottom: 20px;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 1.2rem;
+    font-style: italic;
+    color: var(--gold-light);
+}
+
+.footer-description {
+    max-width: 750px;
+    margin-bottom: 30px;
+    color: rgba(255, 255, 255, 0.68);
+}
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 22px;
+    margin: 30px 0;
+}
+
+.footer-links a {
+    font-size: 0.76rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.75);
+    transition: color var(--transition);
+}
+
+.footer-links a:hover {
+    color: var(--gold-light);
+}
+
+.footer-copyright {
+    padding-top: 25px;
+    margin-top: 35px;
+    border-top: 1px solid var(--border-light);
+    font-size: 0.8rem;
+}
+
+@media (max-width: 1000px) {
+    .nav-dropdown {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        width: 100%;
+    }
+
+    .nav-dropdown-main {
+        width: auto !important;
+    }
+
+    .nav-dropdown-toggle {
+        justify-self: end;
+    }
+
+    .nav-dropdown-menu {
+        position: static;
+        grid-column: 1 / -1;
+        width: 100%;
+        min-width: 0;
+        margin-top: 4px;
+        transform: none;
+        display: none;
+    }
+
+    .nav-dropdown.is-open .nav-dropdown-menu {
+        display: block;
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+    }
+}
+
+@media (max-width: 560px) {
+    .footer {
+        padding: 55px 15px 25px;
+    }
+
+    .footer-links {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .footer-copyright {
+        margin-top: 25px;
+    }
+}
