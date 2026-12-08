@@ -303,12 +303,34 @@ document.addEventListener("DOMContentLoaded", () => {
 
 });
 
-/* LIBRARY DROPDOWN */
-document.querySelectorAll(".nav-dropdown-toggle").forEach((toggle) => {
-  toggle.addEventListener("click", (event) => {
-    event.preventDefault();
-    const parent = toggle.closest(".nav-dropdown");
-    const open = parent.classList.toggle("is-open");
-    toggle.setAttribute("aria-expanded", String(open));
+
+
+
+/* Shared Library dropdown click and keyboard behavior */
+document.addEventListener("DOMContentLoaded", () => {
+  document.querySelectorAll(".nav-dropdown-toggle").forEach((toggle) => {
+    toggle.addEventListener("click", (event) => {
+      event.preventDefault();
+      event.stopPropagation();
+      const dropdown = toggle.closest(".nav-dropdown");
+      const open = dropdown.classList.toggle("is-open");
+      toggle.setAttribute("aria-expanded", String(open));
+    });
+  });
+  document.addEventListener("click", (event) => {
+    document.querySelectorAll(".nav-dropdown.is-open").forEach((dropdown) => {
+      if (!dropdown.contains(event.target)) {
+        dropdown.classList.remove("is-open");
+        dropdown.querySelector(".nav-dropdown-toggle")?.setAttribute("aria-expanded", "false");
+      }
+    });
+  });
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") {
+      document.querySelectorAll(".nav-dropdown.is-open").forEach((dropdown) => {
+        dropdown.classList.remove("is-open");
+        dropdown.querySelector(".nav-dropdown-toggle")?.setAttribute("aria-expanded", "false");
+      });
+    }
   });
 });
