@@ -80,6 +80,15 @@
 .womens-literature-page .wl-intro:before,.womens-literature-page .wl-intro:after{display:none;}
 .womens-literature-page .wl-hero-banner{display:block;width:100%;height:auto;max-height:430px;object-fit:cover;object-position:center;}
 @media(max-width:700px){.womens-literature-page .wl-hero-banner{max-height:none;object-fit:contain;}}
+
+/* Keep the Women's Literature masthead banner at a contained, editorial size. */
+.womens-literature-page .wl-intro{display:flex;justify-content:center;padding:18px 20px;background:#f4efe6}
+.womens-literature-page .wl-hero-banner{width:min(100%,1000px);height:auto;max-height:none;object-fit:contain;margin:0 auto}
+@media(max-width:700px){
+  .womens-literature-page .wl-intro{padding:12px 14px}
+  .womens-literature-page .wl-hero-banner{width:100%;height:auto;max-height:none;object-fit:contain}
+}
+
 </style>
 </head>
 <body>
