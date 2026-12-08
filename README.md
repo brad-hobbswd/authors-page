@@ -1,35 +1,87 @@
 # Brad Hobbs | Christian Author & Biblical Teacher
 
-Official author website for Bradley (Brad) Hobbs, featuring Christian books, biblical teaching, Apostolic and Pentecostal studies, devotionals, fiction, memoir, Christian living, personal stories, and ministry resources.
+Official author website for Bradley (Brad) Hobbs. The site presents his published books, Bible studies, Apostolic and Pentecostal teaching, Christian living resources, discipleship materials, personal stories, memoir, relationship-focused writing, fiction, and ministry projects.
 
 **Live website:** https://brad-hobbswd.github.io/authors-page/  
-**Library:** https://brad-hobbswd.github.io/authors-page/library.html
+**Main Library:** https://brad-hobbswd.github.io/authors-page/library.html  
+**Men's Literature:** https://brad-hobbswd.github.io/authors-page/mens-literature.html  
+**Women's Literature:** https://brad-hobbswd.github.io/authors-page/womens-literature.html  
+**News & Updates:** https://brad-hobbswd.github.io/authors-page/news.html
 
 ## Website Overview
 
-The homepage (`index.html`) introduces Brad Hobbs and highlights selected publications, teaching resources, connected book series, standalone works, and ministry projects. The complete collection is organized in the Library.
+The homepage introduces Brad Hobbs as a Christian author and biblical teacher, highlights selected publications, and links readers to individual book and study websites. The Library provides the broader publication catalog, with additional subject-specific literature pages.
 
-### Homepage Sections
+## Homepage Content
 
-- **Biblical Teaching:** `I Refuse to Stay Bound`, `Beyond the Veil`, and `The Seven Things`.
-- **Christian Living & Discipleship:** `You Have Not Because You Ask Not` and `The Grace of Asking`.
-- **Personal Story:** `From the Bottom to Grace`.
-- **Author Introduction:** An overview of Brad's writing and the purpose of the website.
-- **New Biblical Studies:** `Sodom and Gomorrah` and `The Offering God Can Accept`.
-- **The Who Question Series:** Three books presented together:
-  1. `Who Made You Judge?`
-  2. `Who Gave You Authority?`
-  3. `Who Do You Call, Savior?`
-- **Related Standalone Work:** `Who Are You to Call Unclean? When God Has Made It Holy`. This is a separate book, not Book Four of the Who Question Series. It is positioned near the series because its themes connect with questions of judgment, tradition, belonging, and biblical truth.
-- **Personal Experience & Spiritual Examination:** `SELF-DECEIVED: When Religious Knowledge Replaces Obedience`.
-- **Relationships & Understanding:** `The Other Side of the Story` and `The Other Side of the Story: LGBTQIA+ Edition`.
-- **Support the Writing:** Options for readers to support ongoing books, studies, and ministry projects.
+The homepage currently identifies and features the following sections and publications.
 
-## Library
+### Biblical Teaching — Teaching Materials
 
-The Library provides the broader catalog and organizes books and resources by subject and collection. Each publication has artwork, a description, and a link to its dedicated website when available.
+- **I Refuse to Stay Bound** — a teaching book addressing offense, bitterness, forgiveness, and spiritual freedom through Jesus Christ.
+- **Beyond the Veil** — a church teaching resource examining God's authority, obedience, the condition of the heart, and spiritual leadership.
+- **The Seven Things** — featured among the teaching materials.
+- **FORBID THEM NOT** — featured among the teaching materials.
+- **YET: A Small Word, But Powerful** — featured among the teaching materials.
+- **DISCERNMENT: Men Who Know What Matters** — a men's teaching resource.
 
-### Collection organization
+### Apostolic Bible Study
+
+- **The Children Are Free** — an Apostolic Oneness Bible study series exploring Scripture, interpretation, belonging, and faithful living. The homepage presents this as a separate featured study.
+
+### Christian Living & Discipleship
+
+- **You Have Not Because You Ask Not** — explores asking, receiving, and allowing others the opportunity to give.
+- **The Grace of Asking** — considers giving grace without feeling guilty for receiving it.
+
+### Personal Story
+
+- **Why Must I Fight to Belong?** — a personal, faith-centered reflection on belonging, family, love, and the enduring relationship between a believer and Jesus Christ.
+- **From the Bottom to Grace** — a short personal biography about a family member and the family's experience with struggle, hope, and grace.
+
+### Author Introduction
+
+The homepage includes an author introduction describing writing shaped by Scripture, biblical examination, spiritual growth, healing, relationships, memoir, fiction, and family stories. Readers are directed to the complete Library for the broader collection.
+
+### New Biblical Studies
+
+- **Sodom and Gomorrah** — a historical study tracing references across Genesis, the prophets, Israel's laws, and the New Testament.
+- **The Offering God Can Accept** — a biblical study of Cain and Abel and Abraham and Isaac, examining obedience, faith, surrender, and what God accepts.
+
+### The Question Series
+
+Three connected books are presented as one series:
+
+1. **Who Made You Judge?**
+2. **Who Gave You Authority?**
+3. **Who Do You Call, Savior?**
+
+The series explores questions of judgment, authority, identity, salvation, and biblical truth.
+
+### Related Standalone Work
+
+**Who Are You to Call Unclean? When God Has Made It Holy** is a separate book, not a fourth title in The Question Series. The homepage places the book near the series because its themes connect with religious labels, tradition, judgment, belonging, and biblical truth.
+
+### Personal Experience & Spiritual Examination
+
+**SELF-DECEIVED: When Religious Knowledge Replaces Obedience** draws from personal experience and biblical examination to consider the relationship between religious knowledge, obedience, and lived faith, anchored in James 1:22.
+
+### Relationships & Understanding
+
+- **The Other Side of the Story** — explores relationships, communication, perspective, expectations, and understanding.
+- **The Other Side of the Story: LGBTQIA+ Edition** — extends those conversations to LGBTQIA+ identity, committed relationships, family life, and Christian faith.
+
+### Support the Writing
+
+The homepage includes options for readers to support ongoing books, studies, ministry resources, and creative projects.
+
+## Library & Literature Collections
+
+The Main Library provides the broader catalog, organizing publications and resources by subject and collection. Individual entries include artwork, descriptions, and links to dedicated publication websites when available.
+
+The site also provides dedicated pages for **Men's Literature** and **Women's Literature**, each with its own presentation and subject-focused content.
+
+The Library collection categories include:
 
 - Biblical Studies
 - Memoir & Personal Reflection
@@ -42,50 +94,70 @@ The Library provides the broader catalog and organizes books and resources by su
 
 ### Joseph Bennett Stories
 
-The Library has a dedicated collection for the connected Joseph Bennett stories. Titles are grouped together only when confirmed to belong to this character/story collection. The collection includes all four connected stories:
+The connected Joseph Bennett story collection includes:
 
 - **Beneath Everything**
 - **The Weight of the Pulpit**
 - **Let Not Your Heart Be Troubled**
 - **The Price of a Promise** — Joseph Bennett's story involving a romance scam, broken promises, loss, forgiveness, healing, restoration, and trusting God.
 
-All four titles are grouped together as Joseph Bennett stories.
+These four titles are grouped together as stories in the Joseph Bennett collection.
 
 ## Navigation
 
-Primary navigation:
+The primary site navigation includes:
 
 - Home
 - About
 - Library
+  - Main Library
+  - Men's Literature
+  - Women's Literature
 - Contact
+- News
+
+## Search Engine Information
+
+The homepage's search metadata is intended to describe the actual content visible on the page: Christian books, Bible studies, Apostolic and Pentecostal teaching, Christian living, discipleship, personal stories, memoir, relationships, fiction, devotionals, and ministry resources.
+
+The homepage includes:
+
+- A descriptive HTML title and meta description.
+- An author meta tag identifying Bradley Hobbs.
+- Indexing directives for search engines.
+- A canonical URL identifying the preferred homepage address.
+- Open Graph title and description for social sharing.
+- Twitter/X title, description, and summary-card metadata.
+- Schema.org structured data identifying the website, author, and homepage collection.
+- Semantic page headings, descriptive publication text, and links to dedicated book and study websites.
+
+The repository also includes `robots.txt` and `sitemap.xml`. The robots file permits crawling and identifies the sitemap location. The sitemap lists the site's main public pages.
+
+Search metadata helps search engines interpret a page; it does not guarantee indexing, a particular search result, or a ranking position. Search engines determine whether and how pages appear. Google Search Console can be used to verify the site, inspect URLs, and submit the sitemap.
 
 ## Design & Technical Details
 
 - Static website hosted with GitHub Pages.
 - Responsive layout for desktop, tablet, and mobile.
-- HTML, CSS, and JavaScript.
-- Publication links direct visitors to dedicated book or project websites.
-- Descriptive image alternative text where appropriate.
-- Homepage includes a title, meta description, canonical URL, and semantic headings.
-
-## Search Engine Visibility
-
-The homepage contains descriptive, visible text about the author, subjects, publications, and featured collections. Search engines such as Google may use page content, the title, metadata, headings, links, and other signals to understand and potentially display the site in search results.
-
-Search visibility and ranking are not guaranteed. Google indexing depends on Google's crawling and indexing systems. The website is structured to be search-engine accessible, but appearing in Google results may take time and is not controlled by the README file.
-
-Use **Google Search Console** to verify site ownership, inspect the homepage URL, and submit a sitemap if available.
+- Built with HTML, CSS, and JavaScript.
+- Publication links direct readers to dedicated book or project websites.
+- Descriptive image alternative text is used for publication artwork where appropriate.
+- Canonical URLs identify the preferred address of indexed pages.
 
 ## Repository Files
 
-- `index.html` — homepage
-- `library.html` — publication catalog
-- `about.html` — author information
-- `contact.html` — contact page
-- `styles.css` — site styling
-- `script.js` — navigation and interactive behavior
-- `images/` — images and artwork
+- `index.html` — homepage and featured publications.
+- `library.html` — complete publication catalog.
+- `mens-literature.html` — men's literature collection.
+- `womens-literature.html` — women's literature collection.
+- `about.html` — author information.
+- `contact.html` — contact page.
+- `news.html` — news and updates.
+- `styles.css` — shared site styling.
+- `script.js` — navigation and interactive behavior.
+- `robots.txt` — crawler access directives and sitemap reference.
+- `sitemap.xml` — public page sitemap.
+- `images/` — publication artwork and site images.
 
 ## Author
 
