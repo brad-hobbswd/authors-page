@@ -1610,3 +1610,31 @@ footer {
     width: calc(100% - 28px);
   }
 }
+
+
+
+/* DROPDOWN HOVER BRIDGE: keep the submenu open while the pointer travels
+   from the Library trigger into the submenu links. */
+@media (min-width: 1001px) {
+  .site-header .nav-dropdown-menu {
+    top: 100%;
+    margin-top: 7px;
+  }
+  .site-header .nav-dropdown-menu::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: -9px;
+    height: 10px;
+    background: transparent;
+  }
+  .site-header .nav-dropdown:hover .nav-dropdown-menu,
+  .site-header .nav-dropdown:focus-within .nav-dropdown-menu,
+  .site-header .nav-dropdown.is-open .nav-dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0);
+  }
+}
