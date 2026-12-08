@@ -177,8 +177,8 @@
 }
 @media (min-width: 1500px) {
   #biblical-teaching .editorial-book-grid {
-    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
-    width: 100% !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    width: min(100%, 1120px) !important;
   }
   #biblical-teaching .editorial-book-grid > article:nth-child(4) {
     grid-column: auto !important;
@@ -194,6 +194,66 @@
   #biblical-teaching .editorial-book-grid {
     grid-template-columns: minmax(0, 1fr) !important;
     width: 100% !important;
+  }
+}
+</style>
+
+
+<style id="biblical-teaching-centered-layout">
+/* Keep the Teaching Materials heading and all six covers on one centered grid. */
+#biblical-teaching .publication-category-heading {
+  width: min(100%, 900px) !important;
+  margin: 0 auto clamp(30px, 4vw, 44px) !important;
+  text-align: center !important;
+}
+#biblical-teaching .teaching-grid-final-2026 {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  justify-content: center !important;
+  justify-items: center !important;
+  align-items: start !important;
+  width: min(100%, 1120px) !important;
+  max-width: 1120px !important;
+  margin: 0 auto !important;
+  gap: clamp(28px, 3vw, 42px) !important;
+}
+#biblical-teaching .teaching-grid-final-2026 > article {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  text-align: center !important;
+}
+#biblical-teaching .teaching-grid-final-2026 > article > .book-cover-link {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  width: 100% !important;
+  margin-inline: auto !important;
+}
+#biblical-teaching .teaching-grid-final-2026 > article > .book-cover-link > img {
+  display: block !important;
+  margin-inline: auto !important;
+}
+#biblical-teaching .teaching-grid-final-2026 .showcase-book-content {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  width: 100% !important;
+  text-align: center !important;
+}
+@media (max-width: 900px) {
+  #biblical-teaching .teaching-grid-final-2026 {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    width: min(100%, 760px) !important;
+  }
+}
+@media (max-width: 560px) {
+  #biblical-teaching .teaching-grid-final-2026 {
+    grid-template-columns: minmax(0, 1fr) !important;
+    width: min(100%, 480px) !important;
   }
 }
 </style>
