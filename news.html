@@ -16,18 +16,20 @@
       <span></span><span></span><span></span>
     </button>
     <div class="nav-links" id="primary-navigation">
-      <a href="index.html">Home</a>
-      <a href="about.html">About</a>
+      <a href="index.html" data-page="home">Home</a>
+      <a href="about.html" data-page="about">About</a>
       <div class="nav-dropdown">
-  <a href="library.html" class="nav-dropdown-main">Library</a>
-  <button class="nav-dropdown-toggle" type="button" aria-label="Open Library submenu" aria-expanded="false"><span aria-hidden="true">⌄</span></button>
-  <div class="nav-dropdown-menu">
-    <a href="library.html">Main Library</a>
-    <a href="mens-literature.html">Men's Literature <span class="menu-coming">Coming Soon</span></a>
-  </div>
-</div>
-      <a href="news.html" class="active nav-news-link" aria-current="page">News</a>
-      <a href="contact.html">Contact</a>
+        <div class="nav-dropdown-heading">
+          <a href="library.html" class="nav-dropdown-main" data-page="library">Library</a>
+          <button class="nav-dropdown-toggle" type="button" aria-label="Show Library submenu" aria-expanded="false"><span aria-hidden="true"></span></button>
+        </div>
+        <div class="nav-dropdown-menu">
+          <a href="library.html">Main Library</a>
+          <a href="mens-literature.html">Men's Literature <span class="menu-coming">Explore</span></a>
+        </div>
+      </div>
+      <a href="contact.html" data-page="contact">Contact</a>
+      <a href="news.html" class="nav-news-link" data-page="news" class="active" aria-current="page">News</a>
     </div>
   </nav>
 </header>
