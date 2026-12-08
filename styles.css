@@ -5125,3 +5125,25 @@ img,video,iframe{max-width:100%}
   .site-header .site-logo { font-size:1.02rem; letter-spacing:.045em; }
   .site-header .nav-links { right:12px; width:min(270px,calc(100vw - 24px)); }
 }
+
+
+
+/* Keep header content aligned with the site's main content margins.
+   The dark header background remains full-width; the logo and links share
+   the same centered 1200px content frame as the page sections. */
+.site-header .navbar {
+  box-sizing: border-box;
+  width: min(calc(100% - 40px), 1200px);
+  max-width: 1200px;
+  margin-inline: auto;
+}
+@media (max-width: 1000px) {
+  .site-header .navbar {
+    width: min(calc(100% - 32px), 1200px);
+  }
+}
+@media (max-width: 560px) {
+  .site-header .navbar {
+    width: calc(100% - 28px);
+  }
+}
