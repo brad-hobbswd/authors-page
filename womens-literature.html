@@ -89,6 +89,36 @@
   .womens-literature-page .wl-hero-banner{width:100%;height:auto;max-height:none;object-fit:contain}
 }
 
+
+/* Align the banner with the content column so it feels integrated, not floating. */
+.womens-literature-page .wl-intro{
+  display:block;
+  width:100%;
+  padding:18px 24px 0;
+  margin:0;
+  background:#f4efe6;
+  border:0;
+}
+.womens-literature-page .wl-hero-banner{
+  display:block;
+  width:100%;
+  max-width:1132px;
+  height:auto;
+  max-height:none;
+  object-fit:contain;
+  margin:0 auto;
+  border:1px solid rgba(167,124,50,.22);
+  box-shadow:0 8px 24px rgba(42,34,20,.09);
+}
+.womens-literature-page .womens-literature-content{
+  padding-top:clamp(36px,5vw,58px);
+}
+@media(max-width:700px){
+  .womens-literature-page .wl-intro{padding:12px 16px 0}
+  .womens-literature-page .wl-hero-banner{width:100%;max-width:none;height:auto;border-radius:2px}
+  .womens-literature-page .womens-literature-content{padding-top:34px}
+}
+
 </style>
 </head>
 <body>
