@@ -68,54 +68,29 @@
      NAVIGATION
 ========================================== -->
 <header class="site-header">
-<nav class="navbar" aria-label="Main Navigation">
-<a href="index.html" class="site-logo" aria-label="Brad Hobbs Home">Brad Hobbs</a>
-<div class="library-nav-controls"><div class="library-controls">
-                <div class="library-search">
-                    <label for="library-search">Search</label>
-                    <input
-                        type="search"
-                        id="library-search"
-                        placeholder="Search books..."
-                        autocomplete="off">
-                </div>
-                <div class="library-filter">
-                    <label class="filter-label" for="library-filter">
-                        Collection
-                    </label>
-                    <select
-                        id="library-filter"
-                        class="library-filter-select"
-                        aria-label="Browse books by collection">
-                        <option value="all">All Books</option>
-                        <option value="independent">Independent Writings</option>
-                        <option value="teaching">Teaching Materials</option>
-                        <option value="biblical">Scripture Studies & Biblical Interpretation</option>
-                        <option value="apostolic">Apostolic Doctrine & Pentecostal Studies</option>
-                        <option value="living">Christian Living & Discipleship</option>
-                        <option value="devotional">Devotionals, Prayer & Spiritual Encouragement</option>
-                        <option value="healing">Healing, Recovery & Restoration</option>
-                        <option value="love">Love, Relationships & Human Connection</option>
-                        <option value="memoir">Memoir & Personal Testimony</option>
-                        <option value="ministry">Ministry, Leadership & Church Life</option>
-                        <option value="fiction">Christian Fiction</option>
-                        <option value="bibfiction">Biblical Fiction</option>
-                        <option value="family">Family & Young Readers</option>
-                        <option value="music">Christian Music, Worship & Creative Works</option>
-                    </select>
-                </div>
-            </div>
-</div>
-<button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-navigation"><span></span><span></span><span></span></button>
-<div class="nav-links" id="primary-navigation"><a href="index.html">Home</a><a href="about.html">About</a><div class="nav-dropdown">
-  <a href="library.html" class="nav-dropdown-main active" aria-current="page">Library</a>
-  <button class="nav-dropdown-toggle" type="button" aria-label="Open Library submenu" aria-expanded="false"><span aria-hidden="true">⌄</span></button>
-  <div class="nav-dropdown-menu">
-    <a href="library.html">Main Library</a>
-    <a href="mens-literature.html">Men's Literature <span class="menu-coming">Explore</span></a>
-  </div>
-</div><a href="contact.html">Contact</a><a href="news.html" class="nav-news-link">News</a></div>
-</nav></header>
+  <nav class="navbar" aria-label="Main Navigation">
+    <a href="index.html" class="site-logo" aria-label="Brad Hobbs Home">Brad Hobbs</a>
+    <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="primary-navigation">
+      <a href="index.html" data-page="home">Home</a>
+      <a href="about.html" data-page="about">About</a>
+      <div class="nav-dropdown">
+        <div class="nav-dropdown-heading">
+          <a href="library.html" class="nav-dropdown-main" data-page="library" class="active" aria-current="page">Library</a>
+          <button class="nav-dropdown-toggle" type="button" aria-label="Show Library submenu" aria-expanded="false"><span aria-hidden="true"></span></button>
+        </div>
+        <div class="nav-dropdown-menu">
+          <a href="library.html">Main Library</a>
+          <a href="mens-literature.html">Men's Literature <span class="menu-coming">Explore</span></a>
+        </div>
+      </div>
+      <a href="contact.html" data-page="contact">Contact</a>
+      <a href="news.html" class="nav-news-link" data-page="news">News</a>
+    </div>
+  </nav>
+</header>
 <main>
 <section class="library-page-heading">
   <p class="section-label">THE BRAD HOBBS LIBRARY</p>
