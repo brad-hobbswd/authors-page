@@ -11,17 +11,44 @@
 <link rel="canonical" href="https://brad-hobbswd.github.io/authors-page/womens-literature.html">
 <link rel="stylesheet" href="styles.css">
 <style>
-.womens-literature-page{background:#09121e;color:#f7f0e6;min-height:70vh}
-.womens-literature-hero{padding:clamp(70px,10vw,125px) 20px;text-align:left;background:linear-gradient(120deg,rgba(7,15,25,.96),rgba(7,15,25,.78)),url('https://brad-hobbswd.github.io/men-discernment/images/Seven%20Hikers%20at%20Mountain%20Sunrise.png') center/cover}
-.womens-literature-inner{max-width:1000px;margin:0 auto}
-.womens-literature-page .section-label{color:#dfc486;letter-spacing:.2em}
-.womens-literature-page h1{font-size:clamp(2.5rem,6vw,5rem);line-height:1.05;color:#f7f0e6;margin:0 0 20px}
-.womens-literature-page .hero-subtitle{font-size:clamp(1rem,2vw,1.35rem);color:#e4d9c7;max-width:760px;margin:0 0 25px;line-height:1.8}
-.womens-coming{display:inline-flex;padding:10px 18px;border:1px solid rgba(198,160,82,.5);border-radius:999px;background:rgba(198,160,82,.12);color:#dfc486;font-size:.75rem;letter-spacing:.15em;font-weight:800;text-transform:uppercase}
-.womens-literature-content{max-width:1100px;margin:auto;padding:clamp(42px,6vw,80px) 20px}
-.womens-feature{padding:clamp(24px,4vw,45px);border:1px solid rgba(198,160,82,.25);border-radius:22px;background:linear-gradient(110deg,rgba(198,160,82,.08),rgba(255,255,255,.025))}
-.womens-feature h2{color:#f7f0e6;font-size:clamp(1.6rem,3vw,2.5rem)}
-.womens-feature p{color:#d7d0c5;line-height:1.8}
+/* Women's Literature: independent editorial design */
+.womens-literature-page{--wl-ink:#101b2b;--wl-deep:#091321;--wl-gold:#c9a45e;--wl-pale:#f3eee5;--wl-muted:#c9c1b5;background:var(--wl-deep);color:var(--wl-pale);min-height:70vh;overflow:hidden}
+.womens-literature-page *{box-sizing:border-box}
+.wl-intro{position:relative;padding:clamp(76px,11vw,142px) 24px clamp(68px,9vw,110px);background:radial-gradient(ellipse at 78% 20%,rgba(201,164,94,.13),transparent 34%),linear-gradient(135deg,#101d30 0%,#091321 68%,#151b27 100%);border-bottom:1px solid rgba(201,164,94,.3)}
+.wl-intro:before,.wl-intro:after{content:"";position:absolute;pointer-events:none;border:1px solid rgba(201,164,94,.22);border-radius:50%;width:340px;height:340px;right:-105px;top:-155px}
+.wl-intro:after{width:250px;height:250px;right:-60px;top:-110px;border-color:rgba(201,164,94,.13)}
+.wl-intro-inner{max-width:1120px;margin:auto;position:relative;z-index:1}
+.wl-kicker,.womens-literature-page .section-label{color:var(--wl-gold);font-size:.72rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase}
+.wl-kicker{display:flex;align-items:center;gap:14px;margin:0 0 24px}
+.wl-kicker:before{content:"";width:42px;height:1px;background:var(--wl-gold)}
+.wl-intro h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;letter-spacing:-.035em;font-size:clamp(3rem,7vw,6.2rem);line-height:.98;max-width:800px;margin:0 0 25px;color:#f7f1e8}
+.wl-intro h1 em{color:#d6b979;font-weight:400}
+.wl-intro-copy{font-family:Georgia,"Times New Roman",serif;font-size:clamp(1.08rem,2vw,1.3rem);line-height:1.85;color:#d8d0c4;max-width:720px;margin:0}
+.wl-intro-rule{display:flex;align-items:center;gap:13px;margin-top:36px;color:#d6b979;font-size:.7rem;letter-spacing:.19em;text-transform:uppercase}
+.wl-intro-rule:before,.wl-intro-rule:after{content:"";height:1px;width:48px;background:rgba(201,164,94,.55)}
+.womens-literature-content{max-width:1180px;margin:0 auto;padding:clamp(42px,7vw,88px) 24px}
+.wl-section-heading{display:flex;align-items:end;justify-content:space-between;gap:24px;margin:0 0 28px;padding-bottom:18px;border-bottom:1px solid rgba(201,164,94,.28)}
+.wl-section-heading h2{font:400 clamp(1.8rem,3.5vw,2.65rem)/1.15 Georgia,"Times New Roman",serif;color:#f7f1e8;margin:0}
+.wl-section-heading p{max-width:390px;color:var(--wl-muted);line-height:1.7;margin:0;font-size:.95rem}
+.womens-study-feature{background:linear-gradient(145deg,#142237,#0e1929 72%);border:1px solid rgba(201,164,94,.35);padding:clamp(14px,2.4vw,28px);box-shadow:0 22px 60px rgba(0,0,0,.24)}
+.womens-study-banner-link{display:block;overflow:hidden;background:#0a1422}
+.womens-study-banner{display:block;width:100%;height:auto;max-height:390px;object-fit:cover;object-position:center}
+.womens-study-layout{display:grid;grid-template-columns:minmax(190px,290px) minmax(0,1fr);gap:clamp(26px,5vw,64px);align-items:center;padding:clamp(26px,4vw,48px) clamp(8px,2vw,22px) 16px}
+.womens-study-cover-link{display:block;max-width:260px;margin:auto;box-shadow:0 18px 35px rgba(0,0,0,.42);transition:transform .25s ease}
+.womens-study-cover-link:hover{transform:translateY(-5px)}
+.womens-study-cover{display:block;width:100%;height:auto}
+.womens-study-copy .section-label{margin:0 0 14px}
+.womens-study-copy h2{font:400 clamp(2rem,4vw,3.25rem)/1.08 Georgia,"Times New Roman",serif;color:#f7f1e8;margin:0 0 12px}
+.womens-study-copy p{color:#d4ccbf;line-height:1.85;margin:0 0 16px}
+.womens-study-copy .womens-study-subtitle{font:italic 1.1rem/1.65 Georgia,"Times New Roman",serif;color:#d8bb7c}
+.womens-study-button{display:inline-flex;align-items:center;gap:16px;margin-top:8px;padding:13px 20px;border:1px solid var(--wl-gold);color:#f3dfb4;text-decoration:none;text-transform:uppercase;letter-spacing:.12em;font-size:.72rem;font-weight:800;transition:background .2s ease,color .2s ease}
+.womens-study-button:hover{background:var(--wl-gold);color:#101b2b}
+.wl-collection-note{margin-top:clamp(48px,7vw,82px);padding:clamp(26px,4vw,42px);border-top:1px solid rgba(201,164,94,.3);border-bottom:1px solid rgba(201,164,94,.3);text-align:center;background:linear-gradient(90deg,transparent,rgba(201,164,94,.055),transparent)}
+.wl-collection-note .wl-note-mark{font:2rem Georgia,serif;color:var(--wl-gold);margin-bottom:12px}
+.wl-collection-note h2{font:400 clamp(1.55rem,3vw,2.2rem) Georgia,"Times New Roman",serif;color:#f7f1e8;margin:0 0 12px}
+.wl-collection-note p{max-width:690px;margin:0 auto;color:var(--wl-muted);line-height:1.85}
+@media(max-width:700px){.wl-intro{padding:68px 21px 64px}.wl-intro:before{right:-210px}.wl-intro:after{right:-170px}.womens-literature-content{padding:42px 17px}.wl-section-heading{display:block}.wl-section-heading p{margin-top:12px}.womens-study-layout{grid-template-columns:1fr;gap:28px;padding:25px 7px 10px}.womens-study-cover-link{max-width:210px}.womens-study-banner{max-height:230px;object-fit:cover}.womens-study-copy h2{font-size:2.1rem}}
+@media(prefers-reduced-motion:reduce){.womens-study-cover-link,.womens-study-button{transition:none}}
 </style>
 </head>
 <body>
@@ -36,13 +63,13 @@
 <a href="contact.html" data-page="contact">Contact</a><a href="news.html" class="nav-news-link" data-page="news">News</a>
 </div></nav></header>
 <main class="womens-literature-page">
-<section class="womens-literature-hero"><div class="womens-literature-inner">
-<p class="section-label">FAITH · WISDOM · SPIRITUAL GROWTH</p>
-<h1>Women's Literature</h1>
-<p class="hero-subtitle">Books, biblical teaching series, study resources, and thoughtful conversations created to encourage women in faith, wisdom, spiritual growth, and their walk with Jesus Christ.</p>
-<span class="womens-coming">A Growing Collection</span>
+<section class="wl-intro"><div class="wl-intro-inner">
+<p class="wl-kicker">A curated collection for women</p>
+<h1>Women's <em>Literature</em></h1>
+<p class="wl-intro-copy">A thoughtful gathering of books, biblical studies, and teaching resources created to encourage a deeper life of faith, a richer understanding of Scripture, and a closer walk with Jesus Christ.</p>
+<div class="wl-intro-rule">Faith · Wisdom · Growth</div>
 </div></section>
-<section class="womens-literature-content">
+<section class="womens-literature-content"><div class="wl-section-heading"><h2>Featured Study</h2><p>Explore a guided study created to help women grow in spiritual understanding and discernment.</p></div>
 <section class="womens-study-feature" aria-labelledby="hear-discern-respond-title">
   <a class="womens-study-banner-link" href="https://brad-hobbswd.github.io/women-godsVoice/" aria-label="Open Hear, Discern, Respond Bible study">
     <img class="womens-study-banner" src="https://raw.githubusercontent.com/brad-hobbswd/women-godsVoice/main/images/8CA0B5E8-B646-4DE3-965C-A5190609A83F.png" alt="Hear, Discern, Respond: A Seven-Week Bible Study for Women">
@@ -60,7 +87,7 @@
       <a class="womens-study-button" href="https://brad-hobbswd.github.io/women-godsVoice/">Enter the Study <span aria-hidden="true">↗</span></a>
     </div>
   </div>
-</section></section>
+</section><div class="wl-collection-note"><div class="wl-note-mark">✦</div><h2>A Collection That Continues to Grow</h2><p>More books, Bible studies, and resources will find a home here. Each addition will be presented as part of a carefully gathered library of faith-centered literature and teaching.</p></div></section>
 </main>
 <footer class="footer"><div class="footer-inner"><div class="footer-brand">Brad Hobbs</div><p class="footer-tag">Christian Author · Biblical Teacher</p><p class="footer-motto">Encouraging Faith Through Scripture</p><nav class="footer-links" aria-label="Footer Navigation"><a href="index.html">Home</a><a href="library.html">Library</a><a href="mens-literature.html">Men's Literature</a><a href="womens-literature.html">Women's Literature</a><a href="news.html">News</a><a href="contact.html">Contact</a></nav><p class="footer-copyright">© <span id="year"></span> Brad Hobbs. All Rights Reserved.</p></div></footer>
 <script src="script.js"></script>
