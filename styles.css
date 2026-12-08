@@ -5313,3 +5313,27 @@ img,video,iframe{max-width:100%}
   }
 }
 
+
+
+/* Personal Story cards sit side by side in one horizontal row. */
+.publication-section-story .personal-story-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    align-items: start;
+    gap: clamp(24px, 3vw, 40px);
+    width: 100%;
+    max-width: 1240px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.publication-section-story .personal-story-grid > .editorial-book {
+    width: 100%;
+    min-width: 0;
+}
+
+@media (max-width: 760px) {
+    .publication-section-story .personal-story-grid {
+        grid-template-columns: minmax(0, 1fr) !important;
+    }
+}
