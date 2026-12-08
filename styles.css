@@ -5325,3 +5325,61 @@ img,video,iframe{max-width:100%}
   );
 }
 
+/* THE CHILDREN ARE FREE — styled primary study action */
+.children-free-feature .showcase-book-content > a.editorial-book-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 12px !important;
+  min-height: 48px !important;
+  margin: 18px auto 0 !important;
+  padding: 13px 27px !important;
+  border: 1px solid #d8b56b !important;
+  border-radius: 999px !important;
+  background: linear-gradient(135deg, #e0bf79 0%, #c6a052 100%) !important;
+  color: #142033 !important;
+  box-shadow: 0 9px 22px rgba(0, 0, 0, .22), inset 0 1px 0 rgba(255,255,255,.28) !important;
+  font-size: .76rem !important;
+  font-weight: 800 !important;
+  letter-spacing: .12em !important;
+  line-height: 1.2 !important;
+  text-align: center !important;
+  text-decoration: none !important;
+  text-transform: uppercase !important;
+  transition: transform .2s ease, box-shadow .2s ease, background .2s ease, border-color .2s ease !important;
+}
+.children-free-feature .showcase-book-content > a.editorial-book-link::after {
+  content: "→";
+  display: inline-block;
+  font-size: 1.1rem;
+  line-height: 1;
+  transition: transform .2s ease;
+}
+.children-free-feature .showcase-book-content > a.editorial-book-link:hover {
+  transform: translateY(-3px) !important;
+  border-color: #f0d69c !important;
+  background: linear-gradient(135deg, #f0d69c 0%, #d8b56b 100%) !important;
+  color: #101b2b !important;
+  box-shadow: 0 13px 27px rgba(0, 0, 0, .3), 0 0 0 4px rgba(198,160,82,.10) !important;
+}
+.children-free-feature .showcase-book-content > a.editorial-book-link:hover::after {
+  transform: translateX(4px);
+}
+.children-free-feature .showcase-book-content > a.editorial-book-link:focus-visible {
+  outline: 3px solid #f0d69c !important;
+  outline-offset: 4px !important;
+}
+@media (max-width: 560px) {
+  .children-free-feature .showcase-book-content > a.editorial-book-link {
+    min-height: 46px !important;
+    padding: 12px 23px !important;
+    font-size: .72rem !important;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .children-free-feature .showcase-book-content > a.editorial-book-link,
+  .children-free-feature .showcase-book-content > a.editorial-book-link::after {
+    transition: none !important;
+  }
+}
+
