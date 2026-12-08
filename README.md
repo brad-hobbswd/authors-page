@@ -116,6 +116,12 @@ The primary site navigation includes:
 - Contact
 - News
 
+## News & Updates
+
+The News page at `news.html` is the site's announcement center. It records publication announcements, biblical study additions, library organization and design changes, responsive improvements, and significant website updates. Announcements are arranged newest first and link readers to the relevant library, book, or study page.
+
+The News page includes a descriptive title and meta description, author and indexing directives, canonical URL, Open Graph and Twitter sharing metadata, and Schema.org structured data for the page and a dated update. Its sitemap entry is maintained when the page receives a substantive update.
+
 ## Search Engine Information
 
 The homepage's search metadata is intended to describe the actual content visible on the page: Christian books, Bible studies, Apostolic and Pentecostal teaching, Christian living, discipleship, personal stories, memoir, relationships, fiction, devotionals, and ministry resources.
