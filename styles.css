@@ -5307,22 +5307,17 @@ img,video,iframe{max-width:100%}
   align-self: center !important;
 }
 
-/* Subtle divider separating The Children Are Free from the teaching-materials grid. */
+/* Clear bronze divider separating The Children Are Free from the teaching-materials grid. */
 .children-free-feature {
   position: relative;
 }
 .children-free-feature::before {
   content: "";
   display: block;
-  width: min(180px, 38%);
+  width: 100%;
   height: 1px;
   margin: 0 auto clamp(34px, 4vw, 48px);
-  background: linear-gradient(
-    90deg,
-    rgba(198, 160, 82, 0),
-    rgba(198, 160, 82, 0.72),
-    rgba(198, 160, 82, 0)
-  );
+  background: rgba(169, 126, 54, 0.42);
 }
 
 /* THE CHILDREN ARE FREE — styled primary study action */
