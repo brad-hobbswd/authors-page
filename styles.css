@@ -5175,3 +5175,22 @@ img,video,iframe{max-width:100%}
     transform: translateY(0);
   }
 }
+
+
+/* Featured study: Hear, Discern, Respond */
+.womens-study-feature{overflow:hidden;border:1px solid rgba(198,160,82,.28);border-radius:22px;background:linear-gradient(135deg,rgba(198,160,82,.09),rgba(255,255,255,.025));box-shadow:0 20px 48px rgba(0,0,0,.18)}
+.womens-study-banner-link{display:block;line-height:0;overflow:hidden;background:#111}
+.womens-study-banner{display:block;width:100%;height:auto;max-height:390px;object-fit:cover;object-position:center}
+.womens-study-layout{display:grid;grid-template-columns:minmax(190px,290px) minmax(0,1fr);gap:clamp(25px,5vw,58px);align-items:center;padding:clamp(24px,5vw,54px)}
+.womens-study-cover-link{display:block;max-width:270px;margin:0 auto;line-height:0;filter:drop-shadow(0 18px 22px rgba(0,0,0,.42));transition:transform .2s ease}
+.womens-study-cover-link:hover{transform:translateY(-5px)}
+.womens-study-cover{display:block;width:100%;height:auto;border-radius:5px}
+.womens-study-copy .section-label{color:#dfc486;letter-spacing:.17em;font-size:.72rem;font-weight:800}
+.womens-study-copy h2{font-size:clamp(2rem,4vw,3.2rem);line-height:1.08;color:#f7f0e6;margin:8px 0 12px}
+.womens-study-subtitle{color:#dfc486!important;font-weight:700;font-size:1.05rem}
+.womens-study-copy p{color:#d7d0c5;line-height:1.85}
+.womens-study-button{display:inline-flex;align-items:center;gap:18px;margin-top:12px;padding:13px 20px;border:1px solid #c6a052;border-radius:999px;background:#c6a052;color:#101b2b!important;font-weight:800;text-decoration:none;transition:background .2s ease,transform .2s ease}
+.womens-study-button:hover{background:#dfc486;transform:translateY(-2px)}
+.womens-study-button span{font-size:1.15rem}
+@media(max-width:680px){.womens-study-layout{grid-template-columns:1fr;text-align:center}.womens-study-cover-link{max-width:220px}.womens-study-copy .section-label{margin-top:0}.womens-study-banner{max-height:220px;object-fit:cover}}
+@media(prefers-reduced-motion:reduce){.womens-study-cover-link,.womens-study-button{transition:none}}
