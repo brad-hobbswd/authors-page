@@ -1553,3 +1553,12 @@
     max-width:none !important;
   }
 }
+
+
+/* Center The Seven Things card on the final row of Scripture Studies. */
+@media (min-width: 1025px) {
+  .library-collection[data-category="biblical"] .library-grid > .library-card[data-title="The Seven Things"] {
+    grid-column: 5 / span 4 !important;
+    justify-self:stretch !important;
+  }
+}
