@@ -5531,3 +5531,39 @@ img,video,iframe{max-width:100%}
 @media(prefers-reduced-motion:reduce){
   .christmas-book-art img,.christmas-book-link span{transition:none}
 }
+
+
+/* Christmas book banners: show the complete original artwork */
+.christmas-book-art{
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  width:100%!important;
+  aspect-ratio:2.15 / 1!important;
+  height:auto!important;
+  overflow:hidden!important;
+  background:#10271f!important;
+}
+.christmas-book-art img{
+  display:block!important;
+  width:100%!important;
+  height:100%!important;
+  max-width:100%!important;
+  max-height:100%!important;
+  object-fit:contain!important;
+  object-position:center!important;
+  transform:none!important;
+}
+.christmas-book-art:hover img{
+  transform:none!important;
+}
+@media(max-width:760px){
+  .christmas-book-art{
+    aspect-ratio:2.05 / 1!important;
+  }
+  .christmas-book-art img{
+    width:100%!important;
+    height:100%!important;
+    object-fit:contain!important;
+  }
+}
