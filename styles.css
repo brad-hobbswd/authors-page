@@ -5567,3 +5567,31 @@ img,video,iframe{max-width:100%}
     object-fit:contain!important;
   }
 }
+
+
+/* Let each Christmas banner determine its own natural height.
+   This fills the card width edge-to-edge without cropping or letterboxing. */
+.christmas-book-art{
+  display:block!important;
+  width:100%!important;
+  height:auto!important;
+  aspect-ratio:auto!important;
+  overflow:hidden!important;
+  background:#10271f!important;
+  line-height:0!important;
+}
+.christmas-book-art img{
+  display:block!important;
+  width:100%!important;
+  height:auto!important;
+  max-width:100%!important;
+  max-height:none!important;
+  object-fit:initial!important;
+  object-position:center!important;
+  transform:none!important;
+}
+.christmas-book-art:hover img{transform:none!important}
+@media(max-width:760px){
+  .christmas-book-art{height:auto!important;aspect-ratio:auto!important}
+  .christmas-book-art img{width:100%!important;height:auto!important}
+}
