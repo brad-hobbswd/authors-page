@@ -1,3 +1,6 @@
+/* Search and filters remove unmatched cards and empty collection sections. */
+.library-hidden{display:none !important}
+
 /* Library page layout
    Collection cards reuse the site palette and card foundations from styles.css. */
 
