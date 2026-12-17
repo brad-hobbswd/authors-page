@@ -70,6 +70,33 @@
 <header class="site-header">
   <nav class="navbar" aria-label="Main Navigation">
     <a href="index.html" class="site-logo" aria-label="Brad Hobbs Home">Brad Hobbs</a>
+    <div class="library-nav-controls" role="search" aria-label="Search the library">
+      <div class="library-controls">
+        <input
+          id="library-search"
+          class="library-search"
+          type="search"
+          placeholder="Search all books..."
+          aria-label="Search books by title, subject, or description"
+          autocomplete="off">
+        <select id="library-filter" class="library-filter" aria-label="Filter books by category">
+          <option value="all">All categories</option>
+          <option value="apostolic">Apostolic</option>
+          <option value="biblical">Biblical studies</option>
+          <option value="bibfiction">Biblical fiction</option>
+          <option value="devotional">Devotionals</option>
+          <option value="family">Family</option>
+          <option value="fiction">Fiction</option>
+          <option value="healing">Healing</option>
+          <option value="independent">Independent</option>
+          <option value="living">Christian living</option>
+          <option value="love">Love and relationships</option>
+          <option value="memoir">Memoir</option>
+          <option value="ministry">Ministry</option>
+          <option value="teaching">Teaching</option>
+        </select>
+      </div>
+    </div>
     <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-navigation">
       <span></span><span></span><span></span>
     </button>
