@@ -257,134 +257,64 @@
 
 
 <style id="clean-author-home-2026">
-  .author-home-hero {
-    position: relative;
-    isolation: isolate;
-    overflow: hidden;
-    min-height: 430px;
-    display: grid;
-    place-items: center;
-    padding: clamp(72px, 9vw, 116px) 24px;
-    color: var(--ivory-light);
-    background:
-      radial-gradient(ellipse at 82% 18%, rgba(200,164,93,.19), transparent 38%),
-      linear-gradient(135deg, #09121e 0%, #14253a 58%, #1b2c40 100%);
-  }
-  .author-home-hero::after {
-    content: "";
-    position: absolute;
-    z-index: -1;
-    width: min(42vw, 470px);
-    aspect-ratio: 1;
-    right: -7%;
-    bottom: -42%;
-    border: 1px solid rgba(223,196,134,.2);
-    border-radius: 50%;
-    box-shadow: 0 0 0 34px rgba(223,196,134,.035), 0 0 0 70px rgba(223,196,134,.025);
-  }
-  .author-home-hero-inner {
-    width: min(100%, 900px);
-    text-align: center;
-  }
-  .author-home-eyebrow {
-    margin: 0 0 20px;
-    color: var(--gold-light);
-    font-size: .76rem;
-    font-weight: 700;
-    letter-spacing: .19em;
-    line-height: 1.5;
-  }
-  .author-home-hero h1 {
-    max-width: 850px;
-    margin: 0 auto 22px;
-    color: var(--ivory-light);
-    font-family: Georgia, "Times New Roman", serif;
-    font-size: clamp(2.45rem, 5.7vw, 4.65rem);
-    font-weight: 500;
-    letter-spacing: -.035em;
-    line-height: 1.08;
-  }
-  .author-home-lead {
-    max-width: 740px;
-    margin: 0 auto 14px;
-    color: #f5ead8;
-    font-family: Georgia, "Times New Roman", serif;
-    font-size: clamp(1.12rem, 2vw, 1.42rem);
-    line-height: 1.65;
-  }
-  .author-home-copy {
-    max-width: 700px;
-    margin: 0 auto;
-    color: rgba(252,249,244,.78);
-    font-size: 1rem;
-    line-height: 1.8;
-  }
-  .author-home-actions {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 14px;
-    margin-top: 32px;
-  }
-  .author-home-primary, .author-home-secondary {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    min-height: 48px;
-    padding: 12px 23px;
-    border: 1px solid var(--gold);
-    border-radius: 3px;
-    font-size: .9rem;
-    font-weight: 700;
-    letter-spacing: .025em;
-    text-decoration: none;
-    transition: transform .25s ease, background .25s ease, color .25s ease;
-  }
-  .author-home-primary {
-    color: #111c2b;
-    background: var(--gold-light);
-  }
-  .author-home-secondary {
-    color: var(--ivory-light);
-    background: transparent;
-  }
-  .author-home-primary:hover, .author-home-secondary:hover { transform: translateY(-2px); }
-  .author-home-secondary:hover { color: #111c2b; background: var(--gold-light); }
-  .author-home-mark {
-    position: absolute;
-    right: clamp(24px, 6vw, 90px);
-    top: 28px;
-    color: rgba(223,196,134,.13);
-    font-family: Georgia, "Times New Roman", serif;
-    font-size: clamp(4rem, 10vw, 8rem);
-    line-height: 1;
-    pointer-events: none;
-  }
-  .author-home-library {
-    padding: clamp(58px, 7vw, 88px) 24px;
-    text-align: center;
+  .author-welcome {
+    padding: clamp(38px, 5vw, 58px) 24px clamp(42px, 5vw, 64px);
+    color: var(--navy);
     background: var(--ivory);
+    text-align: center;
   }
-  .author-home-library-inner { width: min(100%, 760px); margin: 0 auto; }
-  .author-home-library h2 {
-    margin: 0 0 14px;
+  .author-welcome-inner {
+    width: min(100%, 820px);
+    margin: 0 auto;
+  }
+  .author-welcome .section-label {
+    margin: 0 0 12px;
+    color: #92733d;
+    font-size: .73rem;
+    font-weight: 700;
+    letter-spacing: .2em;
+  }
+  .author-welcome h1 {
+    max-width: 760px;
+    margin: 0 auto 15px;
     color: var(--navy);
     font-family: Georgia, "Times New Roman", serif;
-    font-size: clamp(2rem, 4vw, 3rem);
+    font-size: clamp(1.8rem, 3.5vw, 2.65rem);
     font-weight: 500;
     line-height: 1.2;
   }
-  .author-home-library p:not(.section-label) {
-    max-width: 680px;
-    margin: 0 auto 25px;
+  .author-welcome p:not(.section-label) {
+    max-width: 730px;
+    margin: 0 auto;
     color: var(--muted);
+    font-size: 1rem;
     line-height: 1.8;
   }
+  .author-welcome-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    min-height: 44px;
+    margin-top: 22px;
+    padding: 10px 21px;
+    border: 1px solid var(--gold);
+    border-radius: 3px;
+    color: var(--navy);
+    background: transparent;
+    font-size: .88rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background .2s ease, color .2s ease, transform .2s ease;
+  }
+  .author-welcome-link:hover {
+    color: #111c2b;
+    background: var(--gold-light);
+    transform: translateY(-2px);
+  }
   @media (max-width: 600px) {
-    .author-home-hero { min-height: 0; padding: 76px 22px 68px; }
-    .author-home-mark { top: 18px; right: 18px; font-size: 4rem; }
-    .author-home-actions { flex-direction: column; align-items: stretch; }
-    .author-home-primary, .author-home-secondary { width: 100%; }
+    .author-welcome { padding: 34px 21px 42px; }
+    .author-welcome h1 { font-size: clamp(1.65rem, 7vw, 2.15rem); }
   }
 </style>
 </head>
@@ -419,18 +349,13 @@
     <img src="YOUR-BANNER-IMAGE-1.jpg" alt="Brad Hobbs author banner" loading="eager" fetchpriority="high" decoding="async">
   </section>
 
-  <section class="author-home-hero" aria-labelledby="author-home-title">
-    <div class="author-home-hero-inner">
-      <p class="author-home-eyebrow">BRADLEY HOBBS · CHRISTIAN AUTHOR &amp; BIBLICAL TEACHER</p>
-      <h1 id="author-home-title">Words shaped by faith.<br>Stories shaped by life.</h1>
-      <p class="author-home-lead">Welcome. My writing brings together biblical teaching, personal stories, and reflections on the moments that shape our walk with Jesus Christ.</p>
-      <p class="author-home-copy">Each work has its own place and purpose. This page offers a small introduction and a seasonal collection. The complete body of books, studies, and resources is waiting in the library.</p>
-      <div class="author-home-actions">
-        <a class="author-home-primary" href="library.html">Explore the Complete Library</a>
-        <a class="author-home-secondary" href="about.html">Meet the Author</a>
-      </div>
+  <section class="author-welcome" aria-labelledby="author-welcome-title">
+    <div class="author-welcome-inner">
+      <p class="section-label">WELCOME</p>
+      <h1 id="author-welcome-title">Faith, stories, and the words that bring us closer to Christ.</h1>
+      <p>Welcome to my author home. Here you will find biblical teaching, personal stories, and reflections shaped by faith and the experiences of everyday life. Each publication has a story and a purpose. I invite you to explore the collection and discover the work that speaks to you.</p>
+      <a class="author-welcome-link" href="library.html">Explore the Complete Library <span aria-hidden="true">→</span></a>
     </div>
-    <div class="author-home-mark" aria-hidden="true">BH</div>
   </section>
 
   <!-- CHRISTMAS COLLECTION -->
