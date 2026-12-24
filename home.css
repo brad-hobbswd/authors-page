@@ -53,3 +53,56 @@ body.home-page{background:#fcf9f4;color:#333;overflow-x:hidden}
 @media(max-width:760px){.home-page .author-banner{width:94%;margin-top:18px;border-radius:14px}.home-page .author-welcome{padding:36px 20px 42px}.home-page .author-welcome h1{font-size:clamp(2rem,7vw,2.7rem)}.home-page .christmas-writing-section{padding:54px 16px}.home-page .christmas-heading{margin-bottom:32px}.home-page .christmas-book-grid{grid-template-columns:1fr;width:min(100%,560px);margin:0 auto}.home-page .christmas-book-copy{padding:24px}.home-page .christmas-closing{font-size:1.15rem}}
 @media(max-width:560px){.home-page .footer{padding:28px 15px 17px}.home-page .footer-discover{margin-bottom:21px;padding:0 3px 21px}.home-page .footer-discover h2{font-size:1.9rem}.home-page .footer-discover-actions{gap:8px}.home-page .footer-discover-actions a{padding:9px 12px;font-size:.68rem}.home-page .footer .footer-links{gap:11px 14px}}
 @media(prefers-reduced-motion:reduce){.home-page .christmas-book-art img,.home-page .author-welcome-link{transition:none}}
+
+
+/* FINAL HOMEPAGE LAYOUT OVERRIDES
+   Strong page-scoped selectors protect the homepage from shared component rules. */
+html body.home-page { background:#fcf9f4 !important; }
+body.home-page > main,
+body.home-page main { display:block !important; width:100% !important; max-width:none !important; margin:0 !important; padding:0 !important; }
+body.home-page main > .author-banner {
+  display:block !important; width:min(94%,1350px) !important; max-width:1350px !important;
+  height:auto !important; max-height:none !important; margin:28px auto 0 !important;
+  padding:0 !important; overflow:hidden !important; border-radius:22px !important;
+  line-height:0 !important;
+}
+body.home-page main > .author-banner img {
+  display:block !important; width:100% !important; max-width:100% !important;
+  height:auto !important; max-height:none !important; object-fit:contain !important;
+  object-position:center !important; margin:0 !important;
+}
+body.home-page main > .author-welcome {
+  display:block !important; width:100% !important; max-width:none !important;
+  margin:0 !important; padding:clamp(42px,5.5vw,68px) 24px !important;
+  background:#fcf9f4 !important; color:#333 !important; text-align:center !important;
+}
+body.home-page .author-welcome-inner {
+  display:block !important; width:min(100%,820px) !important; max-width:820px !important;
+  margin:0 auto !important; padding:0 !important;
+}
+body.home-page .author-welcome .section-label {
+  margin:0 0 12px !important; color:#98763e !important;
+  font-size:.72rem !important; font-weight:700 !important; letter-spacing:.2em !important;
+  text-align:center !important;
+}
+body.home-page .author-welcome h1 {
+  display:block !important; width:100% !important; max-width:780px !important;
+  margin:0 auto 18px !important; color:#101b2b !important;
+  font-family:"Cormorant Garamond",Georgia,serif !important;
+  font-size:clamp(2.25rem,4.5vw,3.55rem) !important;
+  font-weight:600 !important; line-height:1.12 !important; text-align:center !important;
+}
+body.home-page .author-welcome p:not(.section-label) {
+  display:block !important; width:100% !important; max-width:720px !important;
+  margin:0 auto !important; color:#62615d !important;
+  font-size:.98rem !important; line-height:1.8 !important; text-align:center !important;
+}
+body.home-page .author-welcome .author-welcome-link {
+  display:inline-flex !important; width:auto !important; max-width:max-content !important;
+  margin:20px auto 0 !important; padding:10px 21px !important;
+}
+@media(max-width:760px) {
+  body.home-page main > .author-banner { width:94% !important; margin-top:18px !important; border-radius:14px !important; }
+  body.home-page main > .author-welcome { padding:36px 20px 42px !important; }
+  body.home-page .author-welcome h1 { font-size:clamp(2rem,7vw,2.7rem) !important; }
+}
