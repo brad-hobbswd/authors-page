@@ -255,6 +255,138 @@
 }
 </style>
 
+
+<style id="clean-author-home-2026">
+  .author-home-hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    min-height: 430px;
+    display: grid;
+    place-items: center;
+    padding: clamp(72px, 9vw, 116px) 24px;
+    color: var(--ivory-light);
+    background:
+      radial-gradient(ellipse at 82% 18%, rgba(200,164,93,.19), transparent 38%),
+      linear-gradient(135deg, #09121e 0%, #14253a 58%, #1b2c40 100%);
+  }
+  .author-home-hero::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    width: min(42vw, 470px);
+    aspect-ratio: 1;
+    right: -7%;
+    bottom: -42%;
+    border: 1px solid rgba(223,196,134,.2);
+    border-radius: 50%;
+    box-shadow: 0 0 0 34px rgba(223,196,134,.035), 0 0 0 70px rgba(223,196,134,.025);
+  }
+  .author-home-hero-inner {
+    width: min(100%, 900px);
+    text-align: center;
+  }
+  .author-home-eyebrow {
+    margin: 0 0 20px;
+    color: var(--gold-light);
+    font-size: .76rem;
+    font-weight: 700;
+    letter-spacing: .19em;
+    line-height: 1.5;
+  }
+  .author-home-hero h1 {
+    max-width: 850px;
+    margin: 0 auto 22px;
+    color: var(--ivory-light);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2.45rem, 5.7vw, 4.65rem);
+    font-weight: 500;
+    letter-spacing: -.035em;
+    line-height: 1.08;
+  }
+  .author-home-lead {
+    max-width: 740px;
+    margin: 0 auto 14px;
+    color: #f5ead8;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(1.12rem, 2vw, 1.42rem);
+    line-height: 1.65;
+  }
+  .author-home-copy {
+    max-width: 700px;
+    margin: 0 auto;
+    color: rgba(252,249,244,.78);
+    font-size: 1rem;
+    line-height: 1.8;
+  }
+  .author-home-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+    margin-top: 32px;
+  }
+  .author-home-primary, .author-home-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: 12px 23px;
+    border: 1px solid var(--gold);
+    border-radius: 3px;
+    font-size: .9rem;
+    font-weight: 700;
+    letter-spacing: .025em;
+    text-decoration: none;
+    transition: transform .25s ease, background .25s ease, color .25s ease;
+  }
+  .author-home-primary {
+    color: #111c2b;
+    background: var(--gold-light);
+  }
+  .author-home-secondary {
+    color: var(--ivory-light);
+    background: transparent;
+  }
+  .author-home-primary:hover, .author-home-secondary:hover { transform: translateY(-2px); }
+  .author-home-secondary:hover { color: #111c2b; background: var(--gold-light); }
+  .author-home-mark {
+    position: absolute;
+    right: clamp(24px, 6vw, 90px);
+    top: 28px;
+    color: rgba(223,196,134,.13);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(4rem, 10vw, 8rem);
+    line-height: 1;
+    pointer-events: none;
+  }
+  .author-home-library {
+    padding: clamp(58px, 7vw, 88px) 24px;
+    text-align: center;
+    background: var(--ivory);
+  }
+  .author-home-library-inner { width: min(100%, 760px); margin: 0 auto; }
+  .author-home-library h2 {
+    margin: 0 0 14px;
+    color: var(--navy);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 500;
+    line-height: 1.2;
+  }
+  .author-home-library p:not(.section-label) {
+    max-width: 680px;
+    margin: 0 auto 25px;
+    color: var(--muted);
+    line-height: 1.8;
+  }
+  @media (max-width: 600px) {
+    .author-home-hero { min-height: 0; padding: 76px 22px 68px; }
+    .author-home-mark { top: 18px; right: 18px; font-size: 4rem; }
+    .author-home-actions { flex-direction: column; align-items: stretch; }
+    .author-home-primary, .author-home-secondary { width: 100%; }
+  }
+</style>
 </head>
     <body>
         <header class="site-header">
@@ -283,22 +415,21 @@
   </nav>
 </header>
         <main>
-            <section class="author-banner">
-                <img src="YOUR-BANNER-IMAGE-1.jpg" alt="Brad Hobbs biblical study banner" loading="eager" fetchpriority="high">
-            </section>
-            
-<!-- INTRODUCTION TO BRADLEY'S WRITINGS -->
-<section id="my-writing" class="section writing-introduction">
-  <div class="section-inner writing-introduction-inner">
-    <p class="section-label">THE HEART BEHIND THE WORDS</p>
-    <h2>Writings Rooted in Faith, Story, and the Journey of Life</h2>
-    <p class="writing-lead">Every book begins with something worth sharing: a question, a passage of Scripture, a story, or a moment that invites deeper reflection.</p>
-    <p>My writing reaches across biblical teaching, Christian living, personal stories, family, relationships, and seasonal reflections. Some works invite readers to study the Word more closely. Others tell stories that help us consider the faith, courage, hope, and grace woven through ordinary and extraordinary moments.</p>
-    <p>This collection represents different expressions of one purpose: to write with honesty, encourage thoughtful reflection, and point beyond the page.</p>
-  </div>
-</section>
+  <section class="author-home-hero" aria-labelledby="author-home-title">
+    <div class="author-home-hero-inner">
+      <p class="author-home-eyebrow">BRADLEY HOBBS · CHRISTIAN AUTHOR &amp; BIBLICAL TEACHER</p>
+      <h1 id="author-home-title">Words shaped by faith.<br>Stories shaped by life.</h1>
+      <p class="author-home-lead">Welcome. My writing brings together biblical teaching, personal stories, and reflections on the moments that shape our walk with Jesus Christ.</p>
+      <p class="author-home-copy">Each work has its own place and purpose. This page offers a small introduction and a seasonal collection. The complete body of books, studies, and resources is waiting in the library.</p>
+      <div class="author-home-actions">
+        <a class="author-home-primary" href="library.html">Explore the Complete Library</a>
+        <a class="author-home-secondary" href="about.html">Meet the Author</a>
+      </div>
+    </div>
+    <div class="author-home-mark" aria-hidden="true">BH</div>
+  </section>
 
-<!-- CHRISTMAS COLLECTION -->
+  <!-- CHRISTMAS COLLECTION -->
 <section id="christmas-writings" class="section christmas-writing-section" aria-labelledby="christmas-writing-heading">
   <div class="section-inner">
     <div class="christmas-heading">
@@ -338,429 +469,16 @@
   </div>
 </section>
 
-<!-- FEATURED PUBLICATIONS: THREE DISTINCT PAGE SECTIONS -->
-<div id="biblical-teaching" class="showcase-section completed-books-section new-publications-top featured-teaching-top">
-  <div class="section-inner">
-    <div class="publication-category-heading">
-        <p class="section-label">BIBLICAL TEACHING</p>
-        <h3 id="teaching-materials-heading">Teaching Materials</h3>
-        <p>Resources for biblical study, personal growth, and church or group teaching.</p>
-      </div>
-
-      <div class="showcase-book-list teaching-publication-grid editorial-book-grid teaching-grid-final-2026">
-        <article class="showcase-book editorial-book">
-          <a href="https://brad-hobbswd.github.io/i-refuse-to-stay-bound/" target="_blank" rel="noopener" class="book-cover-link">
-            <img src="images/irefusetostay.png" alt="I Refuse to Stay Bound by Bradley Hobbs" loading="lazy" decoding="async">
-          </a>
-          <div class="showcase-book-content">
-            <span class="latest-type">FEATURED BOOK · FAITH & CHURCH LIFE</span>
-            <h3>I Refuse to Stay Bound</h3>
-            <p>A teaching book for churches and group studies that confronts offense, bitterness, forgiveness, and the choice to walk in spiritual freedom through Jesus Christ.</p>
-            <a href="https://brad-hobbswd.github.io/i-refuse-to-stay-bound/" target="_blank" rel="noopener" class="editorial-book-link">Explore the Book</a>
-          </div>
-        </article>
-
-        <article class="showcase-book editorial-book">
-          <a href="https://brad-hobbswd.github.io/beyond-the-veil/" target="_blank" rel="noopener" class="book-cover-link">
-            <img src="images/beyondtheveil.png" alt="Beyond the Veil by Bradley Hobbs" loading="lazy" decoding="async">
-          </a>
-          <div class="showcase-book-content">
-           <span class="latest-type">NEW PUBLICATION · FAITH &amp; CHURCH LIFE</span>
-            <h3>Beyond the Veil</h3>
-            <p>A church teaching resource examining God's authority, obedience, the condition of the heart, and the responsibility that accompanies spiritual leadership.</p>
-            <a href="https://brad-hobbswd.github.io/beyond-the-veil/" target="_blank" rel="noopener" class="editorial-book-link">Explore the Study</a>
-          </div>
-        </article>
-
-        <article class="showcase-book editorial-book">
-          <a href="https://brad-hobbswd.github.io/six-things/" target="_blank" rel="noopener" class="book-cover-link">
-            <img src="https://brad-hobbswd.github.io/six-things/images/CA3FD451-48E1-4ED3-A98F-846B50783B88.png" alt="The Seven Things book cover by Bradley Hobbs" loading="lazy" decoding="async">
-          </a>
-          <div class="showcase-book-content">
-            <span class="latest-type">NEW PUBLICATION · BIBLICAL TEACHING</span>
-            <h3>The Seven Things</h3>
-            <p>A biblical examination of Proverbs 6:16–19, religious culture, inherited traditions, spiritual authority, and every believer’s responsibility to examine themselves by the Word they profess.</p>
-            <a href="https://brad-hobbswd.github.io/six-things/" target="_blank" rel="noopener" class="editorial-book-link">Explore the Book</a>
-          </div>
-        </article>
-
-
-        <article class="showcase-book editorial-book">
-          <a href="https://brad-hobbswd.github.io/forbidThemNOT/" target="_blank" rel="noopener" class="book-cover-link">
-            <img src="https://brad-hobbswd.github.io/forbidThemNOT/images/9FF5FFC4-A538-4815-86CA-0EEBFC8E36B3.png" alt="FORBID THEM NOT: When Religion Becomes a Barrier to Jesus by Bradley Hobbs" loading="lazy" decoding="async">
-          </a>
-          <div class="showcase-book-content">
-            <span class="latest-type">NEW PUBLICATION · FAITH &amp; CHURCH LIFE</span>
-            <h3>FORBID THEM NOT</h3>
-            <p>A thoughtful examination of faith, holiness, religious expectations, and the invitation of Jesus, asking the Church to distinguish biblical instruction from human expectations while remaining a place where people are welcomed to seek the Lord.</p>
-            <a href="https://brad-hobbswd.github.io/forbidThemNOT/" target="_blank" rel="noopener" class="editorial-book-link">Explore the Book</a>
-          </div>
-        </article>
-        <article class="showcase-book editorial-book">
-          <a href="https://brad-hobbswd.github.io/yet/" target="_blank" rel="noopener" class="book-cover-link">
-            <img src="https://brad-hobbswd.github.io/yet/images/03D62A0E-DE8E-48D8-88ED-5D027CB669C7.png" alt="YET: A Small Word, But Powerful by Bradley Hobbs" loading="lazy" decoding="async">
-          </a>
-          <div class="showcase-book-content">
-            <span class="latest-type">FEATURED BOOK · FAITH &amp; SPIRITUAL ENCOURAGEMENT</span>
-            <h3>YET: A Small Word, But Powerful</h3>
-            <p>Drawing from Habakkuk's declaration of faith, this book explores confidence in God when life does not unfold according to expectation, and the choice to keep believing, worshipping, waiting, and praising.</p>
-            <a href="https://brad-hobbswd.github.io/yet/" target="_blank" rel="noopener" class="editorial-book-link">Explore the Book</a>
-          </div>
-        </article>
-        <article class="showcase-book editorial-book">
-          <a href="https://brad-hobbswd.github.io/men-discernment/" target="_blank" rel="noopener" class="book-cover-link">
-            <img src="https://brad-hobbswd.github.io/men-discernment/images/82AFECE1-FA5A-4322-93B4-6E65A3721323.png" alt="DISCERNMENT: Men Who Know What Matters by Bradley Hobbs" loading="lazy" decoding="async">
-          </a>
-          <div class="showcase-book-content">
-            <span class="latest-type">BIBLICAL TEACHING · EIGHT-WEEK SERIES</span>
-            <h3>DISCERNMENT: Men Who Know What Matters</h3>
-            <p>An eight-week biblical teaching for men centered on spiritual discernment, honest conversation, wisdom, and brotherhood. Designed to encourage meaningful discussion, spiritual growth, and stronger relationships through Scripture.</p>
-            <a href="https://brad-hobbswd.github.io/men-discernment/" target="_blank" rel="noopener" class="editorial-book-link">Explore the Teaching</a>
-          </div>
-        </article>
-
-      </div>
-  </div>
-</div>
-
-
-        <section class="children-free-feature" aria-labelledby="children-free-heading">
-          <div class="section-inner">
-            <article class="showcase-book editorial-book">
-              <a href="https://brad-hobbswd.github.io/childrenRfree/" target="_blank" rel="noopener" class="book-cover-link">
-                <img src="https://brad-hobbswd.github.io/childrenRfree/images/children-are-free-cover.png" alt="The Children Are Free by Bradley Hobbs" loading="lazy" decoding="async">
-              </a>
-              <div class="showcase-book-content">
-                <span class="latest-type">NEW PUBLICATION · APOSTOLIC BIBLE STUDY</span>
-                <h3 id="children-free-heading">The Children Are Free</h3>
-                <p>An Apostolic Oneness Bible study series exploring Scripture, interpretation, belonging, and faithful living.</p>
-                <a href="https://brad-hobbswd.github.io/childrenRfree/" target="_blank" rel="noopener" class="editorial-book-link">Explore the Study</a>
-              </div>
-            </article>
-          </div>
-        </section>
-
-<div class="publication-feature-row">
-<section id="christian-living" class="section showcase-section completed-books-section new-publications-top publication-section publication-section-living">
-  <div class="section-inner">
-    <div class="publication-category-heading">
-        <p class="section-label">CHRISTIAN LIVING &amp; DISCIPLESHIP</p>
-        <h3 id="christian-living-heading">New Books on Asking, Receiving, and Grace</h3>
-        <p>Two new publications exploring the courage to ask, the grace to receive, and the freedom to extend grace without carrying unnecessary guilt.</p>
-      </div>
-
-      <div class="showcase-book-list teaching-publication-grid editorial-book-grid">
-        <article class="showcase-book editorial-book">
-          <a href="https://brad-hobbswd.github.io/receive-not-ask-not/" target="_blank" rel="noopener" class="book-cover-link">
-            <img src="https://brad-hobbswd.github.io/authors-page/images/9270C707-CADA-4095-B4DD-ADCB8631579C.png" alt="You Have Not Because You Ask Not by Bradley Hobbs" loading="lazy" decoding="async">
-          </a>
-          <div class="showcase-book-content">
-            <span class="latest-type">NEW PUBLICATION · CHRISTIAN LIVING</span>
-            <h3>You Have Not Because You Ask Not</h3>
-            <p>Through personal stories and honest conversations, this book examines the struggles, fears, and hopes surrounding asking, receiving, and allowing others the opportunity to give.</p>
-            <a href="https://brad-hobbswd.github.io/receive-not-ask-not/" target="_blank" rel="noopener" class="editorial-book-link">Explore the Book</a>
-          </div>
-        </article>
-
-        <article class="showcase-book editorial-book">
-          <a href="https://brad-hobbswd.github.io/the-grace-of-asking/" target="_blank" rel="noopener" class="book-cover-link">
-            <img src="https://brad-hobbswd.github.io/authors-page/images/8CE6E432-A827-4D1C-81C0-06D561C1C102.png" alt="The Grace of Asking by Bradley Hobbs" loading="lazy" decoding="async">
-          </a>
-          <div class="showcase-book-content">
-            <span class="latest-type">NEW PUBLICATION · CHRISTIAN LIVING</span>
-            <h3>The Grace of Asking</h3>
-            <p>Learning to give grace without feeling guilty for receiving it. This book invites readers to reconsider the discomfort of asking, the freedom of receiving, and the grace that makes both possible.</p>
-            <a href="https://brad-hobbswd.github.io/the-grace-of-asking/" target="_blank" rel="noopener" class="editorial-book-link">Explore the Book</a>
-          </div>
-        </article>
-      </div>
-  </div>
-</section>
-</div>
-
-<section id="personal-story" class="section showcase-section completed-books-section new-publications-top publication-section publication-section-story">
-  <div class="section-inner">
-    <div class="publication-category-heading">
-        <p class="section-label">PERSONAL STORY</p>
-        <h3 id="personal-story-heading">A Family Story of Struggle, Hope, and Grace</h3>
-        <p>A short personal biography, separate from the biblical teaching materials.</p>
-      </div>
-
-      <div class="showcase-book-list personal-story-grid editorial-book-grid">
-        <article class="showcase-book editorial-book">
-          <a href="https://brad-hobbswd.github.io/why-must-i-fight-to-belong/" target="_blank" rel="noopener" class="book-cover-link">
-            <img src="https://brad-hobbswd.github.io/why-must-i-fight-to-belong/images/EEEAD64A-D70A-4F82-8959-C3CFECAB9456.png" alt="Why Must I Fight to Belong? by Bradley Hobbs" loading="lazy" decoding="async">
-          </a>
-          <div class="showcase-book-content">
-            <span class="latest-type">NEW PUBLICATION · FAITH &amp; PERSONAL STORY</span>
-            <h3>Why Must I Fight to Belong?</h3>
-            <p>A personal, faith-centered reflection on belonging, family, love, and the enduring relationship between a believer and Jesus Christ.</p>
-            <a href="https://brad-hobbswd.github.io/why-must-i-fight-to-belong/" target="_blank" rel="noopener" class="editorial-book-link">Explore the Book</a>
-          </div>
-        </article>
-        <article class="showcase-book editorial-book">
-          <a href="https://brad-hobbswd.github.io/from-bottom-to-grace/" target="_blank" rel="noopener" class="book-cover-link">
-            <img src="images/frombottomtograce.png" alt="From the Bottom to Grace by Bradley Hobbs" loading="lazy" decoding="async">
-          </a>
-          <div class="showcase-book-content">
-            <span class="latest-type">NEW PUBLICATION · SHORT PERSONAL BIOGRAPHY</span>
-            <h3>From the Bottom to Grace</h3>
-            <p>A short personal biography about a family member, sharing part of their life journey and the family's experience with struggle, hope, and grace.</p>
-            <a href="https://brad-hobbswd.github.io/from-bottom-to-grace/" target="_blank" rel="noopener" class="editorial-book-link">Read the Story</a>
-          </div>
-        </article>
-      </div>
-  </div>
-</section>
-
-<section class="section welcome-section">
-                <div class="section-inner narrow-content">
-                    <p class="section-label">
-                        BRAD HOBBS
-                    </p>
-                    <h1>
-                        Writing That Points Beyond the Page
-                    </h1>
-                    <p class="lead-text">
-                        Christian Author • Biblical Teacher
-                    </p>
-                    <p>
-                        I write because I believe words can encourage people to stop, listen, examine Scripture, and draw closer to Jesus Christ.
-                    </p>
-                    <p>
-                        My completed books and published studies now span biblical research, Apostolic and Pentecostal teaching, Christian living, devotionals, healing, relationships, memoir, fiction, and family stories. Each work reflects a different part of the journey, but the purpose remains the same: to place truth before the reader, invite honest reflection, and point hearts toward Jesus Christ.
-                    </p>
-                    <p>
-                        This site highlights selected completed works. The Library brings together the broader collection, including individual books, connected series, and ministry studies.
-                    </p>
-                </div>
-                <div class="center-button">
-                    <a href="library.html" class="primary-button">
-                        Explore the Complete Library
-                    </a>
-                </div>
-            </section>
-            <!-- =========================================================
-     EDIT THIS AREA: NEW BIBLICAL STUDIES
-     To change a book, edit its title, description, link, and image.
-========================================================= -->
-<section class="section showcase-section biblical-showcase">
-                <div class="section-inner">
-                    <div class="section-heading">
-                        <p class="section-label">
-                            NEW BIBLICAL STUDIES
-                        </p>
-                        <h2>
-                            Questions Worth Examining
-                        </h2>
-                        <p class="sectionText">
-                            New studies that invite careful examination of Scripture, history, context, and the questions behind the text.
-                        </p>
-                    </div>
-                    <article class="showcase-book">
-                        <a href="https://brad-hobbswd.github.io/sodom-and-gomorrah/" target="_blank" rel="noopener" class="book-cover-link">
-                            <img src="https://brad-hobbswd.github.io/sodom-and-gomorrah/images/B6283824-B829-415F-BE13-1A671BF18095.png" alt="Sodom and Gomorrah book cover by Brad Hobbs" loading="lazy" decoding="async">
-                        </a>
-                        <div class="showcase-book-content">
-                            <span class="latest-type">
-                                BIBLICAL &amp; HISTORICAL STUDY
-                            </span>
-                            <h3>
-                                Sodom and Gomorrah
-                            </h3>
-                            <p>
-                                A historical study tracing how Sodom and Gomorrah are remembered across Genesis, the prophets, Israel's laws, and the New Testament.
-                            </p>
-                            <a href="https://brad-hobbswd.github.io/sodom-and-gomorrah/" target="_blank" rel="noopener" class="primary-button">
-                                Explore the Study
-                            </a>
-                        </div>
-                    </article>
-                    <article class="showcase-book">
-                        <a href="https://brad-hobbswd.github.io/the-offering-god-can-accept/" target="_blank" rel="noopener" class="book-cover-link">
-                            <img src="images/A04FE4CA-92B7-4E2E-B98F-033DFCA3542F.png" alt="The Offering God Can Accept book cover by Brad Hobbs" loading="lazy" decoding="async">
-                        </a>
-                        <div class="showcase-book-content">
-                            <span class="latest-type">
-                                BIBLICAL STUDY
-                            </span>
-                            <h3>
-                                The Offering God Can Accept
-                            </h3>
-                            <p>
-                                A biblical study of Cain and Abel and Abraham and Isaac, examining obedience, faith, surrender, and what God accepts.
-                            </p>
-                            <a href="https://brad-hobbswd.github.io/the-offering-god-can-accept/" target="_blank" rel="noopener" class="primary-button">
-                                Explore the Study
-                            </a>
-                        </div>
-                    </article>
-                </div>
-            </section>
-            <!-- =========================================================
-     EDIT THIS AREA: THREE QUESTIONS. ONE UNCHANGING TRUTH.
-     Add, remove, or change a series book inside .series-showcase.
-========================================================= -->
-<section class="section showcase-section who-series-section">
-                <div class="section-inner">
-                    <div class="section-heading">
-                        <p class="section-label">
-                            THE QUESTION SERIES
-                        </p>
-                        <h2>
-                            Three Questions. One Unchanging Truth.
-                        </h2>
-                        <p class="sectionText">
-                            Explore all three books in the series and follow the questions of judgment, authority, identity, salvation, and biblical truth.
-                        </p>
-                    </div>
-                    <div class="series-showcase">
-                        <article class="series-showcase-book">
-                            <a href="https://brad-hobbswd.github.io/who-made-you-judge/" target="_blank" rel="noopener">
-                                <img src="https://brad-hobbswd.github.io/who-made-you-judge/images/book%20cover.png" alt="Who Made You Judge? book cover" loading="lazy" decoding="async">
-                            </a>
-                            <h3>
-                                Who Made You Judge?
-                            </h3>
-                        </article>
-                        <article class="series-showcase-book">
-                            <a href="https://brad-hobbswd.github.io/who-gave-you-authority/" target="_blank" rel="noopener">
-                                <img src="images/whoauthority.png" alt="Who Gave You Authority? book cover" loading="lazy" decoding="async">
-                            </a>
-                            <h3>
-                                Who Gave You Authority?
-                            </h3>
-                        </article>
-                        <article class="series-showcase-book">
-                            <a href="https://brad-hobbswd.github.io/who-do-you-call-savior/" target="_blank" rel="noopener">
-                                <img src="https://brad-hobbswd.github.io/who-do-you-call-savior/saviorBook.png" alt="Who Do You Call, Savior? book cover" loading="lazy" decoding="async">
-                            </a>
-                            <h3>
-                                Who Do You Call, Savior?
-                            </h3>
-                        </article>
-                    </div>
-                    <div class="center-button">
-                        <a href="https://brad-hobbswd.github.io/who-do-you-call-savior/series/index.html" target="_blank" rel="noopener" class="primary-button">
-                            Find the Complete Series
-                        </a>
-                    </div>
-                </div>
-            </section>
-
-<!-- RELATED STANDALONE BOOK: WHO ARE YOU TO CALL UNCLEAN? -->
-<section id="who-unclean" class="section showcase-section completed-books-section new-publications-top publication-section related-standalone-section">
-  <div class="section-inner">
-    <div class="publication-category-heading">
-      <p class="section-label">A RELATED STANDALONE WORK</p>
-      <h3>Who Are You to Call Unclean? When God Has Made It Holy</h3>
-      <p>Not part of the <em>Who</em> question series, this standalone book explores a related conversation about religious labels, tradition, judgment, belonging, and the people Jesus welcomed. Readers drawn to the series may find these questions worth examining as well.</p>
+  <section class="author-home-library" aria-labelledby="author-home-library-title">
+    <div class="author-home-library-inner">
+      <p class="section-label">CONTINUE EXPLORING</p>
+      <h2 id="author-home-library-title">A Place for Every Story</h2>
+      <p>The Christmas collection is only one part of a much larger body of work. Explore the library to discover books, biblical studies, devotionals, and resources arranged by collection.</p>
+      <a class="author-home-primary" href="library.html">Visit the Library <span aria-hidden="true">→</span></a>
     </div>
-    <article class="showcase-book editorial-book">
-      <a href="https://brad-hobbswd.github.io/who-unclean/" target="_blank" rel="noopener" class="book-cover-link">
-        <img src="https://brad-hobbswd.github.io/who-unclean/images/5E56CD70-B184-4471-8E42-3A1C9BAE63D8.png" alt="Who Are You to Call Unclean? When God Has Made It Holy by Bradley Hobbs, book cover" loading="lazy" decoding="async">
-      </a>
-      <div class="showcase-book-content">
-        <span class="latest-type">RELATED BOOK · BIBLICAL EXAMINATION</span>
-        <h3>Who Are You to Call Unclean? When God Has Made It Holy</h3>
-        <p>Through Scripture, reflection, and real-life questions, this book examines the labels people carry, the traditions that become walls, and the responsibility to recognize the dignity of those Jesus calls near.</p>
-        <a href="https://brad-hobbswd.github.io/who-unclean/" target="_blank" rel="noopener" class="editorial-book-link">Visit the Book Website</a>
-      </div>
-    </article>
-  </div>
-</section>
-
-<!-- FEATURED PERSONAL EXPERIENCE EXAMINATION -->
-<section id="personal-examination" class="section showcase-section completed-books-section new-publications-top publication-section publication-section-examination">
-  <div class="section-inner">
-    <div class="publication-category-heading">
-      <p class="section-label">PERSONAL EXPERIENCE &amp; SPIRITUAL EXAMINATION</p>
-      <h3>When Truth Requires Us to Examine Ourselves</h3>
-      <p>A personal examination of the distance between what we know, what we profess, and how we live.</p>
-    </div>
-
-    <article class="showcase-book editorial-book">
-      <a href="https://brad-hobbswd.github.io/self-deceived/" target="_blank" rel="noopener" class="book-cover-link">
-        <img src="https://brad-hobbswd.github.io/self-deceived/1D5B5CC1-53EA-45D1-9E8E-B2E9F154D930.png" alt="SELF-DECEIVED: When Religious Knowledge Replaces Obedience by Bradley Hobbs" loading="lazy" decoding="async">
-      </a>
-      <div class="showcase-book-content">
-        <span class="latest-type">NEW PUBLICATION · PERSONAL EXPERIENCE EXAMINATION</span>
-        <h3>SELF-DECEIVED: When Religious Knowledge Replaces Obedience</h3>
-        <p>Drawing from personal experience and biblical examination, this book confronts the ways religious knowledge, familiarity with Scripture, and sincere conviction can become substitutes for obedience. Anchored in James 1:22, the reader is invited to examine the heart, recognize self-deception, and consider whether the Word heard is being lived.</p>
-        <p>Rather than directing the examination toward someone else, <em>SELF-DECEIVED</em> turns the mirror toward our own lives and asks whether our understanding of truth is reflected in our conduct.</p>
-        <a href="https://brad-hobbswd.github.io/self-deceived/" target="_blank" rel="noopener" class="editorial-book-link">Visit the Book Website</a>
-      </div>
-    </article>
-
-  </div>
-</section>
-
-
-<!-- FEATURED RELATIONSHIP BOOKS -->
-<section id="relationship-books" class="section showcase-section completed-books-section new-publications-top relationship-books">
-  <div class="section-inner">
-    <div class="publication-category-heading">
-      <p class="section-label">RELATIONSHIPS &amp; UNDERSTANDING</p>
-      <h3>There Is More Than One Side to Every Story</h3>
-      <p>Two related editions exploring relationships, communication, perspective, and the value of understanding the experiences carried by others.</p>
-    </div>
-
-    <div class="showcase-book-list editorial-book-grid">
-      <article class="showcase-book editorial-book">
-        <a href="https://brad-hobbswd.github.io/other-side-story/" target="_blank" rel="noopener" class="book-cover-link">
-          <img src="https://brad-hobbswd.github.io/other-side-story/images/A99BB57F-BB81-4E99-8017-21BA52452D85.png" alt="The Other Side of the Story by Bradley Hobbs" loading="lazy" decoding="async">
-        </a>
-        <div class="showcase-book-content">
-          <span class="latest-type">RELATIONSHIPS &amp; PERSONAL GROWTH</span>
-          <h3>The Other Side of the Story</h3>
-          <p>Two people can share the same relationship and experience the same moment in very different ways. This book invites readers to look beyond assumptions, listen with care, and consider the perspectives that shape communication, expectations, hurt, and change.</p>
-          <a href="https://brad-hobbswd.github.io/other-side-story/" target="_blank" rel="noopener" class="editorial-book-link">Explore the Book</a>
-        </div>
-      </article>
-
-      <article class="showcase-book editorial-book">
-        <a href="https://brad-hobbswd.github.io/other-story-lgbt/" target="_blank" rel="noopener" class="book-cover-link">
-          <img src="https://brad-hobbswd.github.io/other-story-lgbt/images/860B33FD-1852-4E7E-B1B8-6D7D5B762C9D.png" alt="The Other Side of the Story LGBTQIA+ Edition by Bradley Hobbs" loading="lazy" decoding="async">
-        </a>
-        <div class="showcase-book-content">
-          <span class="latest-type">LGBTQIA+ EDITION</span>
-          <h3>The Other Side of the Story: LGBTQIA+ Edition</h3>
-          <p>This expanded edition carries the original book's message into conversations about LGBTQIA+ identity, committed relationships, family life, and Christian faith, encouraging readers to approach different experiences with dignity, honesty, and understanding.</p>
-          <a href="https://brad-hobbswd.github.io/other-story-lgbt/" target="_blank" rel="noopener" class="editorial-book-link">Explore This Edition</a>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section class="section support-section-wrapper">
-                <div class="section-inner">
-                    <div class="support-section">
-                        <p class="section-label">
-                            SUPPORT THE WRITING
-                        </p>
-                        <h2>
-                            Help Keep Christian Resources Available
-                        </h2>
-                        <p>
-                            Every book, Bible study, devotional, ministry resource, and website represents hours of prayer, Scripture study, writing, editing, research, design, and development.
-                        </p>
-                        <div class="support-buttons">
-                            <a href="https://cash.app/$brad1gabe" target="_blank" rel="noopener">
-                                Support with Cash App
-                            </a>
-                            <a href="https://paypal.me/brad1god" target="_blank" rel="noopener">
-                                Support with PayPal
-                            </a>
-                        </div>
-                        <p class="support-note">
-                            Prayer is deeply appreciated.
-                        </p>
-                    </div>
-                </div>
-            </section>
-        </main>
-        <footer class="footer">
+  </section>
+</main>
+<footer class="footer">
             <div class="footer-inner">
                 <div class="footer-brand">
                     Brad Hobbs
