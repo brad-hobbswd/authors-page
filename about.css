@@ -1811,3 +1811,97 @@ main > .author-banner + .about-section {
   .about-page .footer-discover { padding:0 4px 22px; margin-bottom:22px; }
   .about-page .footer-discover h2 { font-size:2rem; }
 }
+
+
+/* AUTHOR STATEMENT: a warmer, more editorial presentation */
+.about-page .about-statement {
+  position:relative;
+  overflow:hidden;
+  padding:clamp(76px,9vw,118px) 24px;
+  background:
+    radial-gradient(ellipse at 15% 20%, rgba(200,164,93,.13), transparent 38%),
+    radial-gradient(ellipse at 88% 82%, rgba(16,27,43,.055), transparent 34%),
+    #f6efe4;
+}
+.about-page .about-statement::before,
+.about-page .about-statement::after {
+  content:"";
+  position:absolute;
+  width:210px;
+  height:210px;
+  border:1px solid rgba(173,135,67,.22);
+  border-radius:50%;
+  pointer-events:none;
+}
+.about-page .about-statement::before { top:-142px; left:-92px; }
+.about-page .about-statement::after { right:-118px; bottom:-150px; width:280px; height:280px; }
+.about-page .about-statement-card {
+  position:relative;
+  box-sizing:border-box;
+  max-width:920px;
+  margin:0 auto;
+  padding:clamp(48px,6vw,76px) clamp(26px,7vw,88px) clamp(40px,5vw,60px);
+  overflow:hidden;
+  border:1px solid rgba(179,145,83,.42);
+  border-radius:22px;
+  background:linear-gradient(135deg,#fffefa 0%,#fff 52%,#fbf7ef 100%);
+  box-shadow:0 22px 60px rgba(35,31,24,.10), inset 0 0 0 7px rgba(200,164,93,.055);
+  text-align:center;
+}
+.about-page .about-statement-card::before {
+  content:"";
+  position:absolute;
+  top:0;
+  left:50%;
+  width:92px;
+  height:3px;
+  transform:translateX(-50%);
+  background:linear-gradient(90deg,transparent,#bd9856,transparent);
+}
+.about-page .about-statement-card::after {
+  content:"";
+  position:absolute;
+  left:50%;
+  bottom:27px;
+  width:58px;
+  height:1px;
+  transform:translateX(-50%);
+  background:#c5a46a;
+}
+.about-page .statement-mark {
+  display:block;
+  height:48px;
+  margin:0 0 5px;
+  color:#c3a16a;
+  font-family:"Cormorant Garamond",Georgia,serif;
+  font-size:5.6rem;
+  font-weight:600;
+  line-height:1;
+  opacity:.75;
+}
+.about-page .about-statement-text {
+  max-width:760px;
+  margin:0 auto;
+  color:#172438;
+  font-family:"Cormorant Garamond",Georgia,serif;
+  font-size:clamp(1.55rem,2.7vw,2.15rem);
+  font-weight:500;
+  line-height:1.48;
+  letter-spacing:.005em;
+}
+.about-page .statement-author {
+  display:inline-block;
+  margin:16px 0 0;
+  padding:0 0 3px;
+  color:#8b7044;
+  font-size:.88rem;
+  font-weight:700;
+  letter-spacing:.13em;
+  text-transform:uppercase;
+}
+@media(max-width:600px) {
+  .about-page .about-statement { padding:56px 17px; }
+  .about-page .about-statement-card { padding:42px 22px 48px; border-radius:17px; }
+  .about-page .statement-mark { height:39px; font-size:4.7rem; }
+  .about-page .about-statement-text { font-size:1.48rem; line-height:1.5; }
+}
