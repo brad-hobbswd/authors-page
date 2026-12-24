@@ -316,6 +316,100 @@
     .author-welcome { padding: 34px 21px 42px; }
     .author-welcome h1 { font-size: clamp(1.65rem, 7vw, 2.15rem); }
   }
+
+  /* Compact discovery callout integrated into the site footer */
+  .footer {
+    padding: 38px 20px 20px;
+    background: #07131f;
+  }
+  .footer-inner {
+    width: min(100%, 1200px);
+    margin: 0 auto;
+    text-align: center;
+  }
+  .footer-discover {
+    max-width: 760px;
+    margin: 0 auto 30px;
+    padding: 0 20px 30px;
+    border-bottom: 1px solid rgba(255,255,255,.14);
+  }
+  .footer-eyebrow {
+    margin: 0 0 10px;
+    color: #d9c18a;
+    font-size: .7rem;
+    font-weight: 700;
+    letter-spacing: .2em;
+  }
+  .footer-discover h2 {
+    margin: 0 0 10px;
+    color: #fff;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(1.8rem, 3.4vw, 2.5rem);
+    font-weight: 500;
+    line-height: 1.15;
+  }
+  .footer-discover > p:not(.footer-eyebrow) {
+    max-width: 650px;
+    margin: 0 auto;
+    color: rgba(255,255,255,.72);
+    font-size: .92rem;
+    line-height: 1.65;
+  }
+  .footer-discover-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 18px;
+  }
+  .footer-discover-actions a {
+    display: inline-flex;
+    min-height: 42px;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 9px 18px;
+    border: 1px solid #c8a45d;
+    border-radius: 3px;
+    font-size: .76rem;
+    font-weight: 800;
+    letter-spacing: .06em;
+    text-decoration: none;
+    text-transform: uppercase;
+    transition: background .2s ease, color .2s ease;
+  }
+  .footer-discover-primary {
+    color: #101b29;
+    background: #c8a45d;
+  }
+  .footer-discover-primary:hover {
+    color: #101b29;
+    background: #dfc58b;
+  }
+  .footer-discover-secondary {
+    color: #fff;
+    background: transparent;
+  }
+  .footer-discover-secondary:hover {
+    color: #101b29;
+    background: #c8a45d;
+  }
+  .footer .footer-brand { margin-bottom: 3px; font-size: 1.12rem; }
+  .footer .footer-tag { margin-bottom: 2px; font-size: .76rem; }
+  .footer .footer-motto { margin: 0 0 8px; font-size: 1.05rem; }
+  .footer .footer-description { max-width: 700px; margin: 8px auto 16px; font-size: .8rem; line-height: 1.55; }
+  .footer .footer-links { gap: 8px 20px; margin: 16px 0 18px; }
+  .footer .footer-copyright { padding-top: 14px; font-size: .68rem; }
+  @media (max-width: 600px) {
+    .footer { padding: 30px 16px 18px; }
+    .footer-discover { margin-bottom: 22px; padding: 0 4px 22px; }
+    .footer-discover h2 { font-size: 1.9rem; }
+    .footer-discover > p:not(.footer-eyebrow) { font-size: .86rem; }
+    .footer-discover-actions { gap: 8px; }
+    .footer-discover-actions a { padding: 9px 13px; font-size: .7rem; }
+    .footer .footer-description { margin: 8px auto 14px; }
+    .footer .footer-links { gap: 12px 16px; margin: 14px 0 16px; }
+  }
 </style>
 </head>
     <body>
@@ -398,17 +492,17 @@
   </div>
 </section>
 
-  <section class="author-home-library" aria-labelledby="author-home-library-title">
-    <div class="author-home-library-inner">
-      <p class="section-label">CONTINUE EXPLORING</p>
-      <h2 id="author-home-library-title">A Place for Every Story</h2>
-      <p>The Christmas collection is only one part of a much larger body of work. Explore the library to discover books, biblical studies, devotionals, and resources arranged by collection.</p>
-      <a class="author-home-primary" href="library.html">Visit the Library <span aria-hidden="true">→</span></a>
-    </div>
-  </section>
-</main>
 <footer class="footer">
             <div class="footer-inner">
+                <section class="footer-discover" aria-labelledby="footer-discover-title">
+                    <p class="footer-eyebrow">KEEP EXPLORING</p>
+                    <h2 id="footer-discover-title">Discover the Library</h2>
+                    <p>Explore Christian books, biblical studies, devotionals, fiction, memoirs, and ministry resources.</p>
+                    <div class="footer-discover-actions">
+                        <a class="footer-discover-primary" href="library.html">Explore the Library <span aria-hidden="true">→</span></a>
+                        <a class="footer-discover-secondary" href="contact.html">Get in Touch</a>
+                    </div>
+                </section>
                 <div class="footer-brand">
                     Brad Hobbs
                 </div>
