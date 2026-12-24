@@ -106,3 +106,50 @@ body.home-page .author-welcome .author-welcome-link {
   body.home-page main > .author-welcome { padding:36px 20px 42px !important; }
   body.home-page .author-welcome h1 { font-size:clamp(2rem,7vw,2.7rem) !important; }
 }
+
+
+/* HOMEPAGE FOOTER: REMOVE EXCESS VERTICAL SPACE */
+body.home-page footer.footer {
+  display:block !important;
+  min-height:0 !important;
+  height:auto !important;
+  padding:34px 20px 20px !important;
+}
+body.home-page footer.footer .footer-inner {
+  display:block !important;
+  min-height:0 !important;
+  height:auto !important;
+}
+body.home-page footer.footer .footer-discover {
+  display:block !important;
+  height:auto !important;
+  min-height:0 !important;
+  margin:0 auto 18px !important;
+  padding:0 20px 18px !important;
+}
+body.home-page footer.footer .footer-brand {
+  display:block !important;
+  margin:0 0 3px !important;
+  padding:0 !important;
+}
+body.home-page footer.footer .footer-tag,
+body.home-page footer.footer .footer-motto {
+  margin-top:0 !important;
+}
+body.home-page footer.footer .footer-description {
+  margin:8px auto 12px !important;
+}
+body.home-page footer.footer .footer-links {
+  margin:12px 0 14px !important;
+}
+body.home-page footer.footer .footer-copyright {
+  margin:0 !important;
+  padding-top:12px !important;
+}
+@media(max-width:560px) {
+  body.home-page footer.footer { padding:27px 15px 17px !important; }
+  body.home-page footer.footer .footer-discover {
+    margin-bottom:15px !important;
+    padding:0 3px 15px !important;
+  }
+}
