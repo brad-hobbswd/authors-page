@@ -1638,3 +1638,39 @@ footer {
     transform: translateY(0);
   }
 }
+
+
+/* ABOUT PAGE BANNER SPACING REFINEMENT
+   Preserve the complete artwork. Tighten only the surrounding layout. */
+.author-banner {
+    width: min(94%, 1350px);
+    margin: 18px auto 0;
+    padding: 0;
+    line-height: 0;
+}
+
+.author-banner img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+    object-position: center;
+}
+
+/* Bring the introduction closer to the banner without crowding the text. */
+main > .author-banner + .about-section {
+    padding-top: clamp(34px, 4.5vw, 58px);
+}
+
+@media (max-width: 760px) {
+    .author-banner {
+        width: 94%;
+        margin-top: 14px;
+        border-radius: 14px;
+    }
+
+    main > .author-banner + .about-section {
+        padding-top: 30px;
+    }
+}
