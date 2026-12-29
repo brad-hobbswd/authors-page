@@ -1571,3 +1571,26 @@
     justify-self:stretch !important;
   }
 }
+
+/* Scripture Studies collection: give each banner its full natural display area. */
+.library-collection[data-category="biblical"] .library-card.has-cover .library-cover.is-banner{
+  display:block !important;
+  width:100% !important;
+  height:auto !important;
+  min-height:0 !important;
+  aspect-ratio:auto !important;
+  padding:0 !important;
+  overflow:visible !important;
+  background:transparent !important;
+}
+.library-collection[data-category="biblical"] .library-card.has-cover .library-cover.is-banner img,
+.library-collection[data-category="biblical"] .library-card.has-cover .library-cover.is-banner img.library-banner-image{
+  display:block !important;
+  width:100% !important;
+  height:auto !important;
+  min-height:0 !important;
+  max-width:100% !important;
+  object-fit:contain !important;
+  object-position:center !important;
+  transform:none !important;
+}
