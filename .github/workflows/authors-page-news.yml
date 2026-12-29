@@ -1,0 +1,90 @@
+name: Automatic Authors Page News Update
+
+on:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - "news.html"
+      - ".github/workflows/authors-page-news.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  publish-news:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out Authors Page
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Add the site update to News
+        env:
+          COMMIT_MESSAGE: ${{ github.event.head_commit.message }}
+          COMMIT_URL: ${{ github.event.head_commit.url }}
+          COMMIT_TIMESTAMP: ${{ github.event.head_commit.timestamp }}
+        run: |
+          python3 - <<'PY'
+          import datetime
+          import html
+          import os
+          import pathlib
+          import re
+
+          path = pathlib.Path("news.html")
+          page = path.read_text(encoding="utf-8")
+
+          raw_message = os.environ.get("COMMIT_MESSAGE", "").strip()
+          title = raw_message.splitlines()[0].strip() if raw_message else "Authors Page updated"
+          title = re.sub(r"^(feat|fix|docs|style|refactor|content|update)(\\([^)]*\\))?:\\s*", "", title, flags=re.I)
+          title = title[:140] or "Authors Page updated"
+
+          timestamp = os.environ.get("COMMIT_TIMESTAMP", "")
+          try:
+              date = datetime.datetime.fromisoformat(timestamp.replace("Z", "+00:00"))
+          except ValueError:
+              date = datetime.datetime.now(datetime.timezone.utc)
+          date_text = date.strftime("%B %-d, %Y")
+          iso_date = date.date().isoformat()
+
+          commit_url = os.environ.get("COMMIT_URL", "")
+          safe_title = html.escape(title)
+          safe_url = html.escape(commit_url, quote=True)
+
+          article = f"""      <article class="news-post">
+                  <div class="news-post-meta"><span class="news-tag">AUTHORS WEBSITE UPDATE</span><time datetime="{iso_date}">{date_text}</time></div>
+                  <h2>{safe_title}</h2>
+                  <p>The Authors Page website has been updated. This announcement was added automatically from a change published to the Authors Page repository.</p>
+                  <a class="news-post-link" href="{safe_url}" target="_blank" rel="noopener">View the GitHub change <span aria-hidden="true">→</span></a>
+                </article>
+
+          """
+
+          marker = '      <article class="news-post'
+          position = page.find(marker)
+          if position < 0:
+              raise SystemExit("Could not find the News feed insertion point.")
+
+          page = page[:position] + article + page[position:]
+          page = re.sub(
+              r'(<p class="news-updated">LATEST UPDATE <span>)[^<]*(</span></p>)',
+              lambda match: match.group(1) + date_text + match.group(2),
+              page,
+              count=1
+          )
+          path.write_text(page, encoding="utf-8")
+          PY
+
+      - name: Commit the News announcement
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add news.html
+          if git diff --cached --quiet; then
+            echo "No News changes to publish."
+            exit 0
+          fi
+          git commit -m "news: publish automatic Authors Page update"
+          git push
