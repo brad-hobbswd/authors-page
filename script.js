@@ -147,10 +147,23 @@ document.addEventListener("DOMContentLoaded", () => {
         });
 
         libraryCollections.forEach((collection) => {
-            const hasVisibleCard =
-                collection.querySelector(".library-card:not(.library-hidden)") !== null;
+            const visibleCollectionCards = Array.from(
+                collection.querySelectorAll(".library-card:not(.library-hidden)")
+            );
+            const hasVisibleCard = visibleCollectionCards.length > 0;
 
             collection.classList.toggle("library-hidden", !hasVisibleCard);
+
+            /* Rebuild the collage rhythm from the currently visible search results.
+               Hidden cards never leave gaps or disrupt the featured-card pattern. */
+            collection.querySelectorAll(".library-card").forEach((card) => {
+                card.classList.remove("library-collage-wide", "library-collage-compact");
+            });
+
+            visibleCollectionCards.forEach((card, index) => {
+                const position = index % 5;
+                card.classList.add(position < 2 ? "library-collage-wide" : "library-collage-compact");
+            });
         });
 
         if (resultsCount) {
