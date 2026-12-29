@@ -1648,3 +1648,16 @@
   .library-collection .library-grid>.library-card,
   .library-collection .library-grid>.library-card:nth-child(n){grid-column:1!important;width:100%!important;max-width:none!important}
 }
+
+
+/* Search-aware collage sizing: visible cards are re-indexed by script after every search/filter. */
+.library-collection .library-grid>.library-card.library-collage-wide{grid-column:span 6!important}
+.library-collection .library-grid>.library-card.library-collage-compact{grid-column:span 4!important}
+@media(min-width:621px) and (max-width:900px){
+  .library-collection .library-grid>.library-card.library-collage-wide{grid-column:span 3!important}
+  .library-collection .library-grid>.library-card.library-collage-compact{grid-column:span 2!important}
+}
+@media(max-width:620px){
+  .library-collection .library-grid>.library-card.library-collage-wide,
+  .library-collection .library-grid>.library-card.library-collage-compact{grid-column:1!important}
+}
