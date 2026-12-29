@@ -276,6 +276,11 @@
 @media(max-width:700px){.library-collection[data-category="biblical"] .library-cover.is-banner{height:145px;}}
 
 
+/* Scripture Studies collection: show each complete banner artwork without the zoomed crop. */
+.library-collection[data-category="biblical"] .library-card.has-cover .library-cover.is-banner{height:200px;aspect-ratio:auto;background:#f5f2ec;}
+.library-collection[data-category="biblical"] .library-card.has-cover .library-cover.is-banner img.library-banner-image{width:100%;height:100%;object-fit:contain;object-position:center;}
+@media(max-width:700px){.library-collection[data-category="biblical"] .library-card.has-cover .library-cover.is-banner{height:170px;}}
+
 /* GLOBAL CONSISTENCY: banners share one size and centered artwork across every library section. */
 .library-card.has-cover .library-cover.is-banner{height:200px;aspect-ratio:auto;width:100%;}
 .library-card.has-cover .library-cover.is-banner img.library-banner-image,
