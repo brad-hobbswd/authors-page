@@ -95,10 +95,11 @@ document.addEventListener("DOMContentLoaded", () => {
         const title = card.dataset.title || "";
         const category = card.dataset.category || "";
         const visibleText = card.textContent || "";
+        const collection = card.closest(".library-collection");
+        const heading = collection ? collection.querySelector(".collection-heading") : null;
+        const collectionText = heading ? heading.textContent : "";
 
-        return normalizeText(
-            `${title} ${category} ${visibleText}`
-        );
+        return normalizeText(title + " " + category + " " + visibleText + " " + collectionText);
     };
 
     const matchesCategory = (card) => {
