@@ -1594,3 +1594,57 @@
   object-position:center !important;
   transform:none !important;
 }
+
+
+/* FINAL LIBRARY-WIDE COLLAGE SYSTEM: one repeating layout across every collection. */
+.library-collection .library-grid{
+  display:grid!important;
+  grid-template-columns:repeat(12,minmax(0,1fr))!important;
+  grid-auto-flow:row!important;
+  align-items:stretch!important;
+  gap:clamp(16px,2vw,26px)!important;
+  width:100%!important;
+  max-width:1180px!important;
+  margin-inline:auto!important;
+}
+.library-collection .library-grid>.library-card,
+.library-collection .library-grid>.library-card:nth-child(n){
+  grid-column:span 4!important;
+  width:100%!important;
+  min-width:0!important;
+  max-width:none!important;
+  margin:0!important;
+  justify-self:stretch!important;
+}
+/* Every collection repeats the same collage rhythm: two wide cards, then three compact cards. */
+.library-collection .library-grid>.library-card:nth-child(5n+1),
+.library-collection .library-grid>.library-card:nth-child(5n+2){grid-column:span 6!important}
+.library-collection .library-grid>.library-card:nth-child(5n+3),
+.library-collection .library-grid>.library-card:nth-child(5n+4),
+.library-collection .library-grid>.library-card:nth-child(5n+5){grid-column:span 4!important}
+/* Use the full natural banner image area consistently; never crop or zoom artwork. */
+.library-collection .library-card.has-cover .library-cover.is-banner{
+  display:block!important;width:100%!important;height:auto!important;min-height:0!important;
+  aspect-ratio:auto!important;padding:0!important;overflow:hidden!important;
+}
+.library-collection .library-card.has-cover .library-cover.is-banner img,
+.library-collection .library-card.has-cover .library-cover.is-banner img.library-banner-image{
+  display:block!important;width:100%!important;height:auto!important;min-height:0!important;
+  max-width:100%!important;object-fit:contain!important;object-position:center!important;
+  transform:none!important;transform-origin:center!important;
+}
+.library-collection .library-card.has-cover .library-card-content{
+  min-width:0!important;height:auto!important;overflow-wrap:anywhere!important;
+}
+@media(min-width:621px) and (max-width:900px){
+  .library-collection .library-grid{grid-template-columns:repeat(6,minmax(0,1fr))!important;gap:18px!important}
+  .library-collection .library-grid>.library-card,
+  .library-collection .library-grid>.library-card:nth-child(n){grid-column:span 2!important}
+  .library-collection .library-grid>.library-card:nth-child(5n+1),
+  .library-collection .library-grid>.library-card:nth-child(5n+2){grid-column:span 3!important}
+}
+@media(max-width:620px){
+  .library-collection .library-grid{grid-template-columns:minmax(0,1fr)!important;gap:18px!important}
+  .library-collection .library-grid>.library-card,
+  .library-collection .library-grid>.library-card:nth-child(n){grid-column:1!important;width:100%!important;max-width:none!important}
+}
