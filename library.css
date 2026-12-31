@@ -1661,3 +1661,106 @@
   .library-collection .library-grid>.library-card.library-collage-wide,
   .library-collection .library-grid>.library-card.library-collage-compact{grid-column:1!important}
 }
+
+
+/* FINAL RESPONSIVE COLLAGE REBUILD — desktop and tablet */
+/* Neutralize earlier category-specific grid sizing and use one predictable layout. */
+.library-collection .library-grid{
+  display:grid!important;
+  grid-template-columns:repeat(12,minmax(0,1fr))!important;
+  grid-auto-flow:row!important;
+  align-items:stretch!important;
+  justify-content:stretch!important;
+  gap:clamp(16px,1.8vw,24px)!important;
+  width:100%!important;
+  max-width:1180px!important;
+  margin-inline:auto!important;
+}
+.library-collection .library-grid>.library-card,
+.library-collection .library-grid>.library-card:nth-child(n){
+  grid-column:span 4!important;
+  width:100%!important;
+  min-width:0!important;
+  max-width:none!important;
+  margin:0!important;
+  justify-self:stretch!important;
+  align-self:stretch!important;
+}
+/* Desktop collage: two half-width feature cards, followed by three equal cards. */
+.library-collection .library-grid>.library-card.library-collage-wide{
+  grid-column:span 6!important;
+}
+.library-collection .library-grid>.library-card.library-collage-compact{
+  grid-column:span 4!important;
+}
+/* Keep banner frames consistent while showing the complete original artwork. */
+.library-collection .library-card.has-cover .library-cover.is-banner{
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  width:100%!important;
+  height:auto!important;
+  min-height:0!important;
+  aspect-ratio:16/9!important;
+  padding:0!important;
+  overflow:hidden!important;
+  background:#f5f2ec!important;
+}
+.library-collection .library-card.has-cover .library-cover.is-banner img,
+.library-collection .library-card.has-cover .library-cover.is-banner img.library-banner-image{
+  display:block!important;
+  width:100%!important;
+  height:100%!important;
+  min-height:0!important;
+  max-width:100%!important;
+  object-fit:contain!important;
+  object-position:center!important;
+  transform:none!important;
+}
+.library-collection .library-card .library-card-content{
+  display:flex!important;
+  flex:1 1 auto!important;
+  flex-direction:column!important;
+  min-width:0!important;
+  height:auto!important;
+  overflow-wrap:anywhere!important;
+}
+.library-collection .library-card .book-link{margin-top:auto!important}
+
+/* Landscape and portrait tablets: a stable two-column collage. */
+@media (min-width:621px) and (max-width:1024px){
+  .library-collection .library-grid{
+    grid-template-columns:repeat(6,minmax(0,1fr))!important;
+    gap:18px!important;
+  }
+  .library-collection .library-grid>.library-card,
+  .library-collection .library-grid>.library-card:nth-child(n){
+    grid-column:span 3!important;
+  }
+  /* Featured cards use the full row; remaining cards sit two across. */
+  .library-collection .library-grid>.library-card.library-collage-wide{
+    grid-column:span 6!important;
+  }
+  .library-collection .library-grid>.library-card.library-collage-compact{
+    grid-column:span 3!important;
+  }
+}
+
+/* Phones: one full-width card per row. */
+@media (max-width:620px){
+  .library-collection .library-grid{
+    grid-template-columns:minmax(0,1fr)!important;
+    gap:18px!important;
+  }
+  .library-collection .library-grid>.library-card,
+  .library-collection .library-grid>.library-card:nth-child(n),
+  .library-collection .library-grid>.library-card.library-collage-wide,
+  .library-collection .library-grid>.library-card.library-collage-compact{
+    grid-column:1!important;
+    width:100%!important;
+    max-width:none!important;
+  }
+  .library-collection .library-card.has-cover .library-cover.is-banner{
+    aspect-ratio:16/9!important;
+  }
+}
